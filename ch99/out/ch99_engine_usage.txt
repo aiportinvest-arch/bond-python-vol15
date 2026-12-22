@@ -1,0 +1,8 @@
+엔진 내보내는 이름 79 · 공용 모듈 내보내는 이름 29
+화면이 FI.이름 으로 부르는 것 52 · 부르지 않는 것 27
+부르지 않는 엔진 이름: SD, accrued, amortPv, binomCdf, bootstrapPar, coco, coll2, digEls, elsMC, erfc, gauher, impliedBasis, jacobiEig, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, settleSched, solve2, trancheSpread, triW
+화면이 FIC.이름 으로 부르는 것 23 · 부르지 않는 것 6
+부르지 않는 공용 이름: ddStats, durOf, krd, projSet, sum, transCost
+가장 많은 화면이 부르는 엔진 이름: bondFracP(18), bondP(11), bond(8), N(7), rng(6), bondFrac(5), brentq(5), cbTree(5)
+시험 파일이 부르는 엔진 이름 60
+화면은 안 부르고 시험만 부르는 이름 19 : accrued, amortPv, bootstrapPar, coco, coll2, digEls, elsMC, impliedBasis, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, trancheSpread
