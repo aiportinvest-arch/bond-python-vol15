@@ -1,4 +1,4 @@
-# Bond Investing: Hold Only What the Evidence Supports — Python Code Edition, Volume 15: the code
+# Bond Investing: Hold Only What the Evidence Supports — Python Code Edition, Volume 14: the code
 
 Author: Jason Lee. Experiment scripts and their outputs, one folder per chapter.
 

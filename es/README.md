@@ -1,4 +1,4 @@
-# Inversión en bonos: incluya solo lo que la evidencia respalda — Edición de código en Python, tomo 15: el código
+# Inversión en bonos: incluya solo lo que la evidencia respalda — Edición de código en Python, tomo 14: el código
 
 Autor: Jason Lee. Scripts de los experimentos y sus resultados, una carpeta por capítulo.
 
