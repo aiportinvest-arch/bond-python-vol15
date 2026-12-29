@@ -1,0 +1,21 @@
+Cupón 20.364 + recuperación 3.374 + principal 70.469 = 94.207
+Libre de riesgo 99.452, diferencia 5.244
+
+Choque del diferencial
+    Choque     Precio   Cambio
+    -100pb     98.542   +4.60%
+    +100pb     90.205   -4.25%
+    +200pb     86.511   -8.17%
+    +300pb     83.099  -11.79%
+
+Recup    Difer.    Precio   +100 pb
+   0%     200pb    90.833    -4.41%
+  20%     160pb    92.520    -4.33%
+  40%     120pb    94.207    -4.25%
+  60%      80pb    95.894    -4.16%
+
+ Tasa  Sup. 5a  Aprox.(pb)   Despeje(pb)     Precio
+ 0.5%    97.5%          30          30.3     98.093
+ 2.0%    90.5%         120         119.4     94.207
+ 5.0%    77.9%         300         289.7     87.226
+10.0%    60.7%         600         550.0     77.601

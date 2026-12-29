@@ -1,0 +1,12 @@
+Duración / Emisor / Grupo / BBB o menor
+Normal / Alerta / Alerta / Incumplimiento <- Valores iniciales
+Normal / Alerta / Alerta / Alerta <- BBB o menor 10.0%
+Normal / Alerta / Alerta / Normal <- BBB o menor 7.5%
+Normal / Normal / Normal / Incumplimiento <- Nivel de alerta 90%
+Alerta / Alerta / Alerta / Incumplimiento <- Duración 3.4 años
+Normal / Alerta / Alerta / Incumplimiento <- Duración 6.6 años
+Normal / Alerta / Alerta / Alerta <- Peso y límite BBB 0%
+
+3.4 - 3 = 0.3999999999999999
+7 - 6.6 = 0.40000000000000036
+(7 - 3) * 0.1 = 0.4

@@ -1,0 +1,11 @@
+A11 start values: wv=8.453 dil=0.8333 plain=10.144 bd=94.45 tot=102.90
+A11 non-detachable: wv=8.453 dil=0.8333 plain=10.144 bd=94.45 tot=102.90
+A11 warrant maturity 5y: wv=11.797 dil=0.8333 plain=14.156 bd=94.45 tot=106.25
+A12 start values: eb=106.854 pf=106.979 cr=0.125 pr=100.00 pbx=51%
+A12 hazard rate 5%: eb=106.410 pf=106.979 cr=0.569 pr=100.00 pbx=51%
+Python EB 106.854, default-free issuer 106.979, 3 steps 107.442
+Exchange probability: 12 steps 40.1% 201 steps 51.3%
+Stock 30, hazard rate 0/5/10%: 96.56 94.55 92.64
+Stock 50, hazard rate 0/5/10%: 106.98 106.41 105.97
+Stock 70, hazard rate 0/5/10%: 140.00 140.00 140.00
+Number of issues {'BW': 92, 'CB': 1559, 'EB': 286}

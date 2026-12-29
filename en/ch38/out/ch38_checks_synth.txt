@@ -1,0 +1,6 @@
+Correct formula
+T11 123.0026 expected 123 tol 0.5 pass
+M01 30.8 61.5 123.0 245.9 pass
+Formula without the accrued premium
+T11 124.2764 expected 123 tol 0.5 mismatch
+M01 30.8 61.8 124.3 251.1 pass

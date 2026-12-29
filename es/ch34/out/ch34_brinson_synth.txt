@@ -1,0 +1,19 @@
+Benchmark 4.60%, cartera 4.60%
+Asignación, selección, interacción
+-0.210% +0.200% +0.050% Soberanos
++0.010% +0.200% -0.050% Corporativos
++0.000% -0.200% +0.000% Otros
+-0.200% +0.200% -0.000% Total
+|asignación| 0.0019999999999999992
+|selección|  0.0020000000000000018
+  Soberanos    selección +0.0019999999999999992
+  Corporativos selección +0.0020000000000000018
+  Otros        selección -0.0019999999999999992
+Exceso, asignación, selección, interacción
++0.200% -0.200% +0.400% -0.000% Rendimiento de Otros 9%
++0.200% +0.000% +0.200% +0.000% Pesos iguales al benchmark
+-0.200% -0.200% +0.000% +0.000% Rendimientos iguales al benchmark
+Paralelo, torsión, mariposa, crédito, residuo
++0.100% +0.015% +0.005% -0.100% -0.020% 0.5 años -20 pb
+-0.500% -0.075% -0.025% -0.100% +0.700% 0.5 años +100 pb
++0.000% +0.000% +0.000% -0.100% +0.100% 0 años -20 pb

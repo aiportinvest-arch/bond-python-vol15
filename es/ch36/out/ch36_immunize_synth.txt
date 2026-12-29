@@ -1,0 +1,23 @@
+VP del pasivo 81.87, peso del activo largo 37.5%
+ -200 pb excedente +0.2752
+ -100 pb excedente +0.0650
+   +0 pb excedente +0.0000
+  +50 pb excedente +0.0149
+ +100 pb excedente +0.0580
+ +200 pb excedente +0.2194
+[1] Plazos: peso, duración, varianza, excedente ±100 pb
+4 y 6 años 50.0% 5.00 1 +0.0039/+0.0043
+3 y 7 años 50.0% 5.00 4 +0.0156/+0.0172
+2 y 10 años 37.5% 5.00 15 +0.0580/+0.0650
+1 y 30 años 13.8% 5.00 100 +0.3638/+0.4625
+6 y 10 años 0.0% 6.00 0 -0.7749/+0.8650
+[2] Si la curva se tuerce (choques en pb a 2, 5 y 10 años)
+(-25, 0, 25) -0.5016
+(25, 0, -25) +0.5220
+(0, -25, 0) -1.0298
+[3] Pesos fijos: pasa el tiempo o se mueven las tasas
+Tras 2 años, +0 pb: +0.000 años
+Tras 3 años, +0 pb: +0.625 años
+Tras 4 años, +0 pb: +1.250 años
+Tras 0 años, +100 pb: -0.148 años
+Tras 0 años, -100 pb: +0.151 años

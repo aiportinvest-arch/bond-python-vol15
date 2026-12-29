@@ -1,0 +1,15 @@
+[1] A13 initial values: 103.20 / 95.26 / redemption / 9.1% / 13.0 / 1.30×
+[2] Panel 05: price / choice / proceeds / IRR / multiple
+    6.0 / redemption / 130.0 / 9.1% / 1.30×
+    9.0 / redemption / 130.0 / 9.1% / 1.30×
+    12.0 / redemption / 130.0 / 9.1% / 1.30×
+    15.0 / conversion / 150.0 / 14.5% / 1.50×
+    18.0 / conversion / 180.0 / 21.6% / 1.80×
+    24.0 / conversion / 240.0 / 33.9% / 2.40×
+[3] Changed inputs: choice / IRR / break-even / multiple
+    redemption right off: conversion / 6.3% / 13.0 / 1.20×
+    redemption in 7y: redemption / 3.8% / 13.0 / 1.30×
+    discount rate 15%: redemption / 9.1% / 13.0 / 1.30×
+    price 13: redemption / 9.1% / 13.0 / 1.30×
+    dividend 5%: redemption / 13.7% / 13.0 / 1.45×
+    price 40, ratio 20, 1y: conversion / — / 6.5 / 8.00×

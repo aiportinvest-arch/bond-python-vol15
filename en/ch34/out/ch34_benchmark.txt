@@ -1,0 +1,13 @@
+24mo: after costs +3.99%, before costs +4.49%, AGG +5.03%
+12mo windows: 13, ahead in 6, -1.43 to +0.67pp
+  12mo excess -1.42%, TE 0.73%, IR -1.95
+  24mo excess -0.48%, TE 0.82%, IR -0.58
+  35mo excess -0.19%, TE 0.80%, IR -0.23
+  vs BND excess -0.44%, TE 0.85%, IR -0.52
+  vs IEF excess -0.07%, TE 1.50%, IR -0.05
+Std error of annual excess 0.58% → t = -0.82
+100% IEF compared with IEF
+  fee 24bp: excess -0.2407%, TE 0.00110%, IR -218.71
+  fee 1bp: excess -0.0100%, TE 0.00005%, IR -218.71
+[screen defaults] excess -0.48%, TE 0.82%, IR -0.58
+[screen 100% IEF vs IEF] excess -0.24%, TE 0.00%, IR -218.71

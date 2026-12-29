@@ -1,0 +1,9 @@
+Antes → después del ajuste: rend. 1 año / duración
+Agregado KR A -1.77% → -0.41% / 4.51±0.19 → 4.47±0.15 20251212
+Agregado KR B -3.25% → -0.04% / 4.93±0.30 → 4.76±0.17 20261127
+Corto plazo KR +0.11% → +2.50% / 0.20±0.20 → 0.07±0.01 20261127
+CD KR +2.63% → +2.97% / 0.02±0.03 → 0.00±0.01 20261127
+Correlación semanal: antes → después del ajuste
+Agregado KR A · Agregado KR B 0.71 → 0.99
+Corto plazo KR · CD KR 0.98 → 0.29
+Agregado KR B · Corto plazo KR 0.59 → 0.46

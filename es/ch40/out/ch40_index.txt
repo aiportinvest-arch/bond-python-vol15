@@ -1,0 +1,86 @@
+Id   Cap.   Entr Cifr Pan. Gráf Tabl  Nombre
+A01  2,3,39    9    8    6    4    1  Bonos del Tesoro
+A02  3         6    4    5    3    2  Bonos municipales
+A03  3         7    4    5    2    2  Bonos de agencias
+A04  5         7    7    6    5    1  Bonos corporativos
+A05  6         7    4    5    3    1  Bonos extranjeros
+A06  7         6    4    5    4    1  Bonos indexados a la inflación
+A07  7         8    4    5    3    1  Bonos de tasa flotante
+A08  8         6    4    5    3    1  Capital híbrido perpetuo
+A09  8         6    4    5    3    1  Bonos subordinados
+A10  9        15    7    5    3    2  Bonos convertibles
+A11  10        9    5    5    4    1  Bonos con warrants
+A12  10        7    5    5    3    1  Bonos canjeables
+A13  11        8    6    5    3    2  Preferentes convertibles rescatables
+A15  8         9    5    5    3    1  Bonos CoCo (AT1)
+A16  8         6    5    4    3    1  Comparación de híbridos
+A17  12        6    4    4    3    1  Bonos garantizados
+A18  13       12    5    5    4    1  Notas ELS / DLS
+A20  14        6    5    5    4    1  Notas con capital protegido
+A21  18        6    5    4    3    1  Notas vinculadas al crédito
+A22  15        6    5    5    3    1  Valores respaldados por hipotecas
+A23  15        7    4    4    2    1  ABS y titulización PF
+A24  16        8    5    4    4    1  Tramos CDO / CLO
+A25  17        7    6    4    3    1  Swaps de incumplimiento
+A26  18        6    4    4    3    1  Swaps de retorno total
+A27  17        6    5    4    3    1  Índices CDS
+A28  18        6    4    6    4    3  CDS n-ésimo impago
+A29  19        8    5    5    4    1  Swaps de tasas
+A30  19        7    5    5    4    1  Swaps de divisas
+A31  19        5    4    4    3    1  Reempaquetado y asset swaps
+A32  18        5    4    4    3    1  Swaptions de crédito
+A33  4         6    6    4    3    1  Bonos rescatables y OAS
+A34  20        8    7    7    4    2  Futuros de bonos
+A35  20        6    5    5    3    2  Repo y mercado monetario
+A36  5         6    4    4    3    1  Bonos financieros
+A37  19        8    4    4    3    1  Opciones de tasas
+B01  1         7    3    6    3    2  Mapa de productos
+B02  2         5    4    4    4    1  Reproducción de la curva
+B04  2         3    4    4    3    1  Curvas globales
+B05  5         4    4    5    5    1  Reproducción de diferenciales
+B06  9,13      3    3    4    2    2  Mercado mezzanine y estructurado
+B07  6         4    4    3    2    1  Futuros de divisas y base
+C01  21        9    5    8    6    2  Riesgo de tasas
+C02  23       11    6    7    6    1  Riesgo de crédito
+C03  24        6    5    6    4    2  Migración y VaR de crédito
+C04  25        6    3    5    4    1  Riesgo de liquidez
+C05  25        6    4    4    3    1  Riesgo cambiario y cobertura
+C06  26        5    4    5    2    3  Concentración
+C07  26        6    6    7    4    2  VaR y ES
+C08  26        5    4    6    4    2  Escenarios de estrés
+C09  27        8    5    5    4    1  Laboratorio CVA y XVA
+C10  27        6    5    4    3    1  Exposición regulatoria
+C11  28       11    2    4    1    2  Control de límites
+C12  22        9    5    8    6    4  Riesgo de curva PCA
+D01  29       10    6    6    4    3  Construcción de cartera
+D02  29        6    4    4    4    1  Rebalanceo
+D03  33        5    7    5    3    2  Descomposición del rendimiento
+D04  34        8    5    4    2    2  Atribución de desempeño
+D05  34        7    9    5    2    2  Frente al benchmark
+D06  36        6    6    4    3    1  Duración e inmunización
+D07  37        4    4    4    3    1  Réplica de índices
+D08  35        5    3    4    2    2  Informe de desempeño
+E01  38        2    5    3    2    1  Respaldo y verificación
+E02  38        2    5    4    1    2  Guía y estado de datos
+P01  30        7    6    5    1    2  Régimen de mercado
+P02  30       13    6    6    1    4  Diseño régimen × tipo
+P03  31        9    6    8    2    5  Comparación de ETF y fondos
+P04  31       17    6    6    1    4  Panel de riesgo
+P05  35       17    6    8    1    5  Evaluación de desempeño
+P06  30        2    4    3    1    2  Casos por tipo
+Q01  32       10    6    3    1    2  Buscador de emisiones
+Q02  32        8    6    6    3    3  Mis posiciones: ingreso y análisis
+Q03  32        3    5    4    2    2  Calendario de vencimientos y emisiones
+Q04  2         2    5    3    1    2  Panel de tasas
+Q05  20        4    5    4    1    3  Correlación de futuros del Tesoro
+Q06  5         2    5    3    0    3  Tabla de rendimientos por tipo y plazo
+Q07  15        2    5    3    1    2  Panorama de deuda titulizada
+Q08  5         1    5    3    1    2  Panorama de bonos ESG
+Q09  31        2    5    3    1    2  Panel de ETF de bonos
+Q10  3         2    5    3    2    1  Distribución de negociación
+Q11  3         1    2    4    0    2  Resultados de subastas del Tesoro
+Q12  24        3    5    4    1    2  Guía de calificación e incumplimiento
+Q13  1         1    4    5    3    4  Resumen del mercado de emisión
+R01  29       14    5    4    2    2  Conjunto de escenarios de curva
+R03  2         8    5    3    1    2  Conversor precio-rendimiento por liquidación
+Pantallas 84 | Total entradas, cifras, paneles, gráficos, tablas 548 409 396 234 146

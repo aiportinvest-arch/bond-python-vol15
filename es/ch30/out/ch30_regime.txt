@@ -1,0 +1,14 @@
+2026-11-27 10 años +19 pb, pendiente +25 pb, AA- -2 pb, HYG/IEF -2.2%
+440 meses, con varios regímenes a la vez: 91
+Régimen, meses | IEF a 3 meses: media / peor / alzas (n)
+①Alza         56 | +1.7% / -5.1% / 76% (34)
+②Baja         70 | +1.0% / -5.2% / 69% (35)
+③Plana       111 | +1.0% / -9.3% / 60% (73)
+④Empinada    139 | +1.5% / -5.0% / 72% (100)
+⑤Diferencial  37 | +2.1% / -5.0% / 68% (34)
+⑥Estable     131 | -0.2% / -8.4% / 46% (91)
+③ contado por tramos continuos: 15 veces
+Umbral de pendiente  0 pb: ③  50 meses, ahora ⑥
+Umbral de pendiente 24 pb: ③ 107 meses, ahora ⑥
+Umbral de pendiente 25 pb: ③ 111 meses, ahora ③
+Umbral de pendiente 50 pb: ③ 166 meses, ahora ③

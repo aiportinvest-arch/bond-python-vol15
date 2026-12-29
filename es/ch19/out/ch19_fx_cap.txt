@@ -1,0 +1,13 @@
+EE. UU. 10 años 4.94% (2026-11-27), KTB 10 años 3.835% (11-27)
+   Base  Cob. 1 año  UST c/cob.      vs. KTB
+ -100bp      -2.07%      2.87%      -96.3bp
+  -40bp      -1.49%      3.45%      -38.6bp
+    0bp      -1.11%      3.83%       -0.1bp
+KTB - EE. UU.: -116 a -16bp, 237 días de negociación
+
+Motor: swap -2.0626, asset swap a precio 100: 91.9bp
+Cap 0.2132 - floor 1.0560 = -0.8429
+Anualidad 1.6858 x (F-K) = -0.8429, cap con modelo normal 0.2088
+CD 3.40% -> con cap 3.51%, ahorro -1,066 decenas de miles de KRW
+CD 4.40% -> con cap 3.61%, ahorro +7,934 decenas de miles de KRW
+CD 5.40% -> con cap 3.61%, ahorro +17,934 decenas de miles de KRW

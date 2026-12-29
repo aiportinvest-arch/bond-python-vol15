@@ -1,0 +1,9 @@
+  Inicial   Tasa 5% Riesgo 4%
+  100.000    95.624   100.000 Bono del Tesoro
+   98.494    94.207    93.416 Bono corporativo
+  100.000   100.000   100.000 Bono de tasa flotante
+  886.920   860.708   886.920 ELB, parte de bono
+  115.681   107.337   115.681 MBS
+   -2.063     2.460    -2.063 Swap, paga fijo
+Duración del Tesoro: 4.491 años
+Bono corporativo sin impago: 104.08

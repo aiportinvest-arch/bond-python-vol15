@@ -1,0 +1,10 @@
+Treasury 10y - real 10y = breakeven: 259/259 days
+2026-11-25 Treasury 4.85 real 2.73 breakeven 2.12 by division 2.06
+Breakeven range 2.12 2.5 last ('2026-11-27', 2.15)
+Setting: screen price, cap value | Python price
+Start values: 100.000, — | 100.000
+Discount margin 1.5%: 99.049, — | 99.049
+Path +100bp: 101.649, — | 101.649
++Cap 3.5%: 100.771, 1.144 | 100.771
++Volatility 50%: 100.771, 1.673 | 100.771
+Price after a +200bp rate shock 100.000

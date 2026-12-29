@@ -1,0 +1,10 @@
+Effective duration (R-squared)
+SHY  1.64 (77%)  IEF  7.27 (98%)  TLT 13.71 (92%)
+AGG  5.81 (97%)  LQD  7.19 (89%)  HYG  3.37 (51%)
+TIP  4.65 (84%)  EMB  6.33 (67%)  
+
+Type             Dur.  +100bp -100bp   Flat  Steep Spread
+Insurer          8.64  -8.64% +8.64% -0.03% +0.03% -2.16%
+Securities firm  4.22  -4.22% +4.22% -1.16% +1.16% -2.11%
+Asset manager    5.73  -5.73% +5.73% -1.48% +1.48% -1.42%
+Pension          7.46  -7.46% +7.46% -0.58% +0.58% -2.07%

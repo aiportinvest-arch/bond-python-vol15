@@ -1,0 +1,10 @@
+Criterio     HHI    Efect. Peso máx.
+Emisor       0.094   10.6  15%
+Sector       0.272    3.7  35%
+Calificación 0.320    3.1  42%
+Plazo        0.369    2.7  48%
+
+99%, 10 días      VaR/ES hist.    VaR/ES norm.
+Mov. grande  0%   2.03% / 2.37%   2.08% / 2.40%
+Mov. grande  2%   2.01% / 2.62%   2.04% / 2.38%
+Mov. grande  5%   3.14% / 5.10%   2.82% / 3.22%

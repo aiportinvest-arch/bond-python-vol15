@@ -1,0 +1,19 @@
+Duration 5.5y (3-7) OK
+Issuer 8.5/10%  used 85%  Warning
+Group 12/15%  used 80%  Warning
+BBB-and-below 10.5/10%  used 105%  Breach
+
+Shock loss (unit: KRW 100 million), now vs all at limit
+                   Now   Limit
+Issuer            51.0    60.0
+Group             72.0    90.0
+BBB-and-below      6.3     6.0
+Rates +100bp      55.0    70.0
+Simple sum 184.3 (18.4%), all at limit 226.0
+If the issuer is inside the largest group: 133.3
+
+Limits implied by tolerable loss
+ Loss     Iss/Grp     <=BBB    Dur.
+   3%        5.0%     50.0%      3y
+   5%        8.3%     83.3%      5y
+  10%       16.7%    100.0%     10y

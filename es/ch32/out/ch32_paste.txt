@@ -1,0 +1,12 @@
+[Valores iniciales] 8684.76 / 4.19 a / 3.97% / -352.75 mill.
+[Call ejercido] 8684.76 / 4.19 a / 3.97% / -352.75 mill.
+  Comas              nominal 1000, compra 0, call 0
+  Tabulador y %      nominal 1000, compra 0, call 0
+  Termina en 3,000   nominal 3, compra 0, call 0
+  Campos tras 3,000  cuenta como línea no leída
+  Comillas           cuenta como línea no leída
+  Coma en el nombre  cuenta como línea no leída
+  Falta el nominal   cuenta como línea no leída
+  Plazo de 61 años   cuenta como línea no leída
+  Call a 5 años      nominal 1000, compra 100, call 5
+62 líneas: leídas 60, líneas con error [61, 62]

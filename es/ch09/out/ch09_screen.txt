@@ -1,0 +1,10 @@
+Caso: teórico en pantalla, bono, opción | teórico en Python
+Valores iniciales: 107.442, 95.891, 11.551 | 107.442
+60 pasos: 106.545, 95.893, 10.652 | 106.545
+Tasa de riesgo 5%: 106.956, 94.210, 12.745 | 106.956
+Put 105: 109.184, 95.891, 13.293 | 109.184
+Reajuste 70%, acción 35: 100.000, 95.891, 4.109 | 100.000
+3 años, cupón 2%: 116.380, 89.926, 26.454 | 116.380
+CWB, 753 ruedas: 250 días +0.4% a +40.1%, mínimo a 60 días -16.3%
+Número de avisos {'Decisión de emitir convertibles': 20}
+Emisiones CB 1559

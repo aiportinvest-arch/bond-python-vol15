@@ -1,0 +1,24 @@
+[1] Valores iniciales: 835.27 / 164.73 / 73.2% / 22.50 / 1,146.4
+    Volatilidad 40%: participación 48.6%
+    Tasa 3%: participación 48.1%
+    Tasa 0%: participación 0.0%
+[2] Panel 05: índice al vencimiento / reembolso / rend. anual ELB / bono del Tesoro
+    70% / 1,000.0 / 0.00% / 3.69% / ▼
+    90% / 1,000.0 / 0.00% / 3.69% / ▼
+    100% / 1,000.0 / 0.00% / 3.69% / ▼
+    110% / 1,054.7 / 1.79% / 3.69% / ▼
+    120% / 1,109.4 / 3.52% / 3.69% / ▼
+    130% / 1,164.1 / 5.19% / 3.69% / ▲
+    150% / 1,273.5 / 8.39% / 3.69% / ▲
+[3] Bono del Tesoro a 3 años 20251127 ~ 20261127, 245 días hábiles
+    Participación mínima 46.5% (tasa 2.902%, 20260108)
+    Participación máxima 58.7% (tasa 4.122%, 20260928)
+    Participación final 54.7% (tasa 3.687%, 20261127)
+    Participación mediana 54.5%
+[4] Último día: rendimiento del Tesoro a 3 años 11.47%, equilibrio 121.0%,
+    probabilidad de superarlo 34.1%
+    Por volatilidad: 15% 65%  20% 55%  25% 47%  30% 41%  40% 33%
+[5] Primera frase de la pantalla (plazo de 1 año):
+    Señal actual — Con Tesoro 1a KRX 3.720% (2026-11-27)
+[6] Saldo en el depositario coreano (KSD): ELB 454,098,
+    47.1% de los cuatro tipos

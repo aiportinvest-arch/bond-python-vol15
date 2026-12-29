@@ -1,0 +1,21 @@
+Treasury 1y 3.70%, breakeven widening 8.3bp
++  0bp   4.00%  screen 4.00%
++ 10bp   3.63%  screen 3.63%
++ 25bp   3.08%  screen 3.08%
++ 50bp   2.18%  screen 2.18%
++100bp   0.39%  screen 0.39%
++200bp  -3.07%  screen -3.07%
+Equal instalments: WAL 5.00 → 2.63, table unchanged
+
+  N  Trd  Vol share Top 10%
+ 50    49    99.353%    100% Treasury
+ 50    29     0.031%     58% Municipal
+ 50    25     0.016%     78% Agency
+ 50    25     0.036%     70% Financial
+ 50    30     0.214%     95% Corporate
+ 22    11     0.007%     99% Subordinated
+ 14    10     0.315%     99% Hybrid (perpetual)
+ 40     3     0.004%       — Convertible
+ 40     6     0.023%     34% MBS
+ 40     5     0.001%     94% ABS
+Of 406 issues, 193 traded; max/median 158,833x

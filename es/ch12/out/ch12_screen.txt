@@ -1,0 +1,22 @@
+[1] Panel 04: ratio de colateral / recuperación / diferencial
+    / precio / pérdida
+    50% / 70.0% / 60 bp / 96.89 / 30.0
+    80% / 88.0% / 24 bp / 98.45 / 12.0
+    100% / 100.0% / 0 bp / 99.49 / 0.0
+    110% / 100.0% / 0 bp / 99.49 / 0.0
+    130% / 100.0% / 0 bp / 99.49 / 0.0
+    150% / 100.0% / 0 bp / 99.49 / 0.0
+[2] Cambio de entradas: recuperación / diferencial
+    / sin garantía / precio
+    Colateral 80%: 88.0% / 24 bp / 120 bp / 98.45
+    Colateral 50%, recup. del emisor 20%: 60.0% / 80 bp / 160 bp / 96.03
+    Colateral 80%, tasa de riesgo 8%: 88.0% / 96 bp / 480 bp / 95.50
+    Colateral 80%, plazo 10 años: 88.0% / 24 bp / 120 bp / 97.30
+[3] Diferencial a 3 años (pb) 2024-10-31 ~ 2026-11-27, 508 días hábiles
+    mínimo / mediana / máximo / último
+    AA- − Tesoro: 39.2 / 58.2 / 72.3 / 65.5
+    BBB- − Tesoro: 624.1 / 637.6 / 653.0 / 649.5
+    BBB- − AA-: 574.1 / 580.8 / 586.3 / 584.0
+[4] Mapa de productos (20261130): 10 bonos cubiertos,
+    saldo 2.04 billones de KRW
+    cupón 2.76~3.20%, plazo restante 2.7~7.7 años

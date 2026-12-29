@@ -1,0 +1,15 @@
+Cobertura -1.55% FX +0.00% Total +3.39%
+FX      Cob.0% 50%    100%
+-10.00% -5.06% -0.84% +3.39%
+-5.00% -0.06% +1.66% +3.39%
++0.00% +4.94% +4.17% +3.39%
++5.00% +9.94% +6.67% +3.39%
++10.00% +14.94% +9.17% +3.39%
+Plazo - spot -19.38 KRW -1.49%
+Cobertura 100%: suma +3.39% producto +3.38%
+FX -10%, cobertura 0%: suma -5.06% producto -5.55%
+Tasa KRW +2.00% Cobertura -2.35% Total +2.59%
+Tasa KRW +2.80% Cobertura -1.55% Total +3.39%
+Tasa KRW +3.50% Cobertura -0.85% Total +4.09%
+Tasa KRW +4.35% Cobertura +0.00% Total +4.94%
+Tasa KRW +5.00% Cobertura +0.65% Total +5.59%

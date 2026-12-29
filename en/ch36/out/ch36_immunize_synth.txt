@@ -1,0 +1,23 @@
+Liability PV 81.87, long-asset weight 37.5%
+ -200bp surplus +0.2752
+ -100bp surplus +0.0650
+   +0bp surplus +0.0000
+  +50bp surplus +0.0149
+ +100bp surplus +0.0580
+ +200bp surplus +0.2194
+[1] Maturity pairs: weight, duration, variance, ±100bp surplus
+4y/6y 50.0% 5.00 1 +0.0039/+0.0043
+3y/7y 50.0% 5.00 4 +0.0156/+0.0172
+2y/10y 37.5% 5.00 15 +0.0580/+0.0650
+1y/30y 13.8% 5.00 100 +0.3638/+0.4625
+6y/10y 0.0% 6.00 0 -0.7749/+0.8650
+[2] If the curve twists (2y, 5y, 10y shocks in bp)
+(-25, 0, 25) -0.5016
+(25, 0, -25) +0.5220
+(0, -25, 0) -1.0298
+[3] Weights held fixed while time passes or rates move
+after 2y, +0bp: +0.000y
+after 3y, +0bp: +0.625y
+after 4y, +0bp: +1.250y
+after 0y, +100bp: -0.148y
+after 0y, -100bp: +0.151y

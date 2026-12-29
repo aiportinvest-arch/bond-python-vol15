@@ -1,0 +1,14 @@
+[1] ratio   recov.  spread   price   loss
+      50%    70.0%    60bp   96.89   30.0
+      80%    88.0%    24bp   98.45   12.0
+     100%   100.0%     0bp   99.49    0.0
+     105%   100.0%     0bp   99.49    0.0
+[2] Default-free bond 99.64
+    Recovery 100%: survival 90.85 + default 8.64 = 99.49, 3.3bp
+    Unsecured 40%: survival 90.85 + default 3.46 = 94.30, 119.1bp
+[3] Recovery/spread (bp) by fall in collateral value at default
+              0%        10%        20%        30%
+ 100% 100.0%/  0  94.0%/ 12  88.0%/ 24  82.0%/ 36
+ 105% 100.0%/  0  96.7%/  7  90.4%/ 19  84.1%/ 32
+ 120% 100.0%/  0 100.0%/  0  97.6%/  5  90.4%/ 19
+ 140% 100.0%/  0 100.0%/  0 100.0%/  0  98.8%/  2

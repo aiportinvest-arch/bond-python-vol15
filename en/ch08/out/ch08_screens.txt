@@ -1,0 +1,16 @@
+A08 start values: call=97.865 ext=87.601 exp=94.786 gap=-3.079
+A08 coupon deferral 50%: call=97.865 ext=64.509 exp=87.858 gap=-10.007
+A09 start values: sen=80 bp mid=120 bp sub=160 bp pr=96.77
+A15 start values: pt=5.0% pr=99.002 pf=104.212 el=5.211 ey=7.25%
+A15 CET1 11%: pt=0.0% pr=104.208 pf=104.212 el=0.005 ey=6.00%
+A15 CET1 7%: pt=10.6% pr=93.202 pf=104.212 el=11.010 ey=8.74%
+A16 start values: s1=60 bp s2=113 bp s3=161 bp s4=203 bp wid=143 bp
+A16 excess P&L by realized hazard rate: senior | sub | perp | CoCo
+   0.00% | +60 bp | +113 bp | +113 bp | +141 bp
+   0.75% | +30 bp | +56 bp | +56 bp | +77 bp
+   1.50% | +0 bp | +0 bp | +0 bp | +0 bp
+   2.25% | -30 bp | -56 bp | -56 bp | -77 bp
+   3.00% | -60 bp | -113 bp | -112 bp | -154 bp
+   4.50% | -120 bp | -225 bp | -225 bp | -309 bp
+BBB- spread, 508 days: 624~653bp, max 60-day widening 18bp, windows that widened 50%
+Issue names with perp 426 contingent 192

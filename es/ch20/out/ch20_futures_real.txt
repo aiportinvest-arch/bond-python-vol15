@@ -1,0 +1,22 @@
+20261127, CD 3.40%, KRW por contrato
+Futuro     Liq.   Teór. Base tot.   C.pant.   C.rend.
+(Liq.: liquidación; Teór.: contado teórico; C.: carry de pantalla/rendimiento)
+ 3 años  103.69  103.70    -6,840   +84,823   +17,123
+ 5 años  105.80  105.71   +88,271   +80,882   +20,496
+10 años  109.67  109.60   +69,022   +73,274   +27,430
+Base total a 3 años, 245 días hábiles: -0.66 a +0.15, media -0.25
+
+Correlación de rendimientos diarios, liquidación del futuro
+(240 días hábiles): 3, 5, 10 y 30 años
+    1.00  0.52  0.94  0.76
+    0.52  1.00  0.55  0.52
+    0.94  0.55  1.00  0.84
+    0.76  0.52  0.84  1.00
+
+Correlación de rendimientos diarios, contado subyacente
+(240 días hábiles): 3, 5, 10 y 30 años
+    1.00  0.95  0.90  0.74
+    0.95  1.00  0.94  0.81
+    0.90  0.94  1.00  0.87
+    0.74  0.81  0.87  1.00
+Días con operaciones: 3 años 100%, 5 años 25%, 10 años 100%, 30 años 99%

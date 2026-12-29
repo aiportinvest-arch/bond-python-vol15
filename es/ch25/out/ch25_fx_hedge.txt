@@ -1,0 +1,12 @@
+[1] CD 3.40% - SOFR 3.95% → resultado anual de la cobertura -0.55%
+[2] Cobertura / peor mes / 5% inferior / mejor mes / vol. total
+    0% -8.46% -4.93% +6.85% 10.88%
+   50% -4.25% -2.49% +3.40% 7.10%
+   88% -1.02% -0.61% +0.75% 5.88%
+  100% -0.05% -0.05% -0.05% 6.00%
+Pantalla: 10.35%, 7.10%, 88.41%, -0.28% | diferencia máxima 3e-17
+[3] Volatilidad cambiaria: dólar 10.35%, euro 10.04%, yen 10.89%
+    Cobertura de mínima volatilidad por correlación: -60% → 65%, -40% → 77%, -20% → 88%, +0% → 100%, +20% → 100%
+[4] Desviación estándar de la variación diaria de las tasas, últimos 250 días
+  Bono del Tesoro de Corea a 3 años   4.8bp
+  Bono del Tesoro de EE. UU. a 5 años 5.1bp

@@ -1,0 +1,12 @@
+[Initial values] 8684.76 / 4.19 y / 3.97% / -352.75 m
+[Call exercised] 8684.76 / 4.19 y / 3.97% / -352.75 m
+  Commas             face 1000, buy price 0, call 0
+  Tabs and %         face 1000, buy price 0, call 0
+  Ends in 3,000      face 3, buy price 0, call 0
+  Fields after 3,000 counted as an unreadable line
+  Quotes             counted as an unreadable line
+  Comma in name      counted as an unreadable line
+  Face missing       counted as an unreadable line
+  61 y left          counted as an unreadable line
+  Call 5 y           face 1000, buy price 100, call 5
+62 lines: read 60, error lines [61, 62]

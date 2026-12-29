@@ -1,0 +1,17 @@
+Single name 123bp, first-to-default 494bp
+Defs       MC  Integ  No hdg     FTD   5 CDS (KRW 100 million)
+0       66.9%  67.2%     0.0   -24.7   -30.8
+1       22.7%  22.0%   -60.0   -12.9   -27.8
+2        7.8%   7.5%  -120.0   -68.3   -24.6
+3        1.8%   2.4%  -180.0  -124.6   -20.8
+4        0.6%   0.7%  -240.0  -182.5   -15.9
+5        0.2%   0.1%  -300.0  -242.3   -12.5
+2+      10.4%  10.7%  -140.9   -88.1   -23.2
+all    100.0% 100.0%   -28.3   -28.6   -29.3
+
+TRS funding rate = SOFR + 1.00% = 4.95%
+Receiver P&L on a notional of 100 (KRW 100 million units)
+HYG 1y price return +0.48%, receiver -4.47
+LQD 1y price return -2.41%, receiver -7.36
+EMB 1y price return -0.63%, receiver -5.58
+AGG 1y price return -0.59%, receiver -5.54

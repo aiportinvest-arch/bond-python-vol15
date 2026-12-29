@@ -1,0 +1,8 @@
+Nombres que exporta el motor 79 · nombres que exporta el módulo común 29
+Llamados por las pantallas como FI.nombre 52 · no llamados 27
+Nombres del motor no llamados: SD, accrued, amortPv, binomCdf, bootstrapPar, coco, coll2, digEls, elsMC, erfc, gauher, impliedBasis, jacobiEig, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, settleSched, solve2, trancheSpread, triW
+Llamados por las pantallas como FIC.nombre 23 · no llamados 6
+Nombres comunes no llamados: ddStats, durOf, krd, projSet, sum, transCost
+Nombres del motor llamados por más pantallas: bondFracP(18), bondP(11), bond(8), N(7), rng(6), bondFrac(5), brentq(5), cbTree(5)
+Nombres del motor que llama el archivo de pruebas 60
+Nombres que solo llaman las pruebas, no las pantallas 19 : accrued, amortPv, bootstrapPar, coco, coll2, digEls, elsMC, impliedBasis, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, trancheSpread

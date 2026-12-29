@@ -1,0 +1,13 @@
+24 meses: con costos +3.99%, sin costos +4.49%, AGG +5.03%
+Ventanas de 12 meses: supera en 6 de 13, -1.43 ~ +0.67 pp
+  12 meses: exceso -1.42%, error de seguimiento 0.73%, ratio de información -1.95
+  24 meses: exceso -0.48%, error de seguimiento 0.82%, ratio de información -0.58
+  35 meses: exceso -0.19%, error de seguimiento 0.80%, ratio de información -0.23
+  vs. BND: exceso -0.44%, error de seguimiento 0.85%, ratio de información -0.52
+  vs. IEF: exceso -0.07%, error de seguimiento 1.50%, ratio de información -0.05
+Error estándar del exceso anual 0.58% → t = -0.82
+IEF al 100% comparado con IEF
+  comisión 24 pb: exceso -0.2407%, error de seguimiento 0.00110%, ratio de información -218.71
+  comisión 1 pb: exceso -0.0100%, error de seguimiento 0.00005%, ratio de información -218.71
+[Pantalla, valores iniciales] exceso -0.48%, error de seguimiento 0.82%, ratio de información -0.58
+[Pantalla, IEF 100% vs. IEF] exceso -0.24%, error de seguimiento 0.00%, ratio de información -218.71

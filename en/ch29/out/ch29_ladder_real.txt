@@ -1,0 +1,9 @@
+Curve date 20261127, 46 candidate government bonds (traded yield used for 44)
+  1y slot: maturity 2027-12  coupon 2.875%  yield 3.317%  duration 0.99
+  2y slot: maturity 2028-12  coupon 2.750%  yield 3.499%  duration 1.93
+  3y slot: maturity 2029-12  coupon 1.375%  yield 3.707%  duration 2.90
+  4y slot: maturity 2030-12  coupon 1.500%  yield 3.705%  duration 3.82
+  5y slot: maturity 2031-12  coupon 2.375%  yield 3.752%  duration 4.62
+Ladder        yield 3.596%  duration 2.85  convexity 11.5  +100bp -2.79%  +200bp -5.47%
+Barbell (55%) yield 3.558%  duration 3.00  convexity 14.3  +100bp -2.93%  +200bp -5.71%
+Bullet        yield 3.709%  duration 3.08  convexity 11.2  +100bp -3.02%  +200bp -5.93%

@@ -1,0 +1,10 @@
+Real 98.121 nominal 109.895 breakeven 2.470%
+Principal adjustment 28.0
+Inflation 1.00%: vs nominal bond -1.49 pp
+Inflation 2.47%: vs nominal bond +0.00 pp
+Inflation 2.50%: vs nominal bond +0.03 pp
+Inflation 4.00%: vs nominal bond +1.55 pp
+If the real yield changes in 1y (inflation 2.5%, 1y hold)
+1.2%: value today 98.12, 1y return +3.73%
+1.6%: value today 94.48, 1y return +0.27%
+2.0%: value today 90.98, 1y return -3.06%

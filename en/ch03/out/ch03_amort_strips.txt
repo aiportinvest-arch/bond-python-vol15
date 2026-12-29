@@ -1,0 +1,15 @@
+         Price     WAL   1bp chg Interest   +30bp
+Bullet 100.000   5.000    0.0451    20.00   -1.34
+Equal  100.000   2.625    0.0244    10.50   -0.73
+
+STRIPS Price    Dur. Yld +100bp
+     100.000    8.18     -7.79%  Bond
+      32.703    4.83     -4.66%  Coupons
+      67.297    9.80     -9.32%  Principal
+       1.961    0.49     -0.49%  First coupon
+
+Agency spread Price In +50bp
+      40bp  100.607   -2.39%  Policy bank
+      50bp  100.000   -2.97%  Public corp.
+      30bp  101.219   -1.80%  Public corp. guarantee
+      60bp   99.397   -3.55%  Fund/public agency

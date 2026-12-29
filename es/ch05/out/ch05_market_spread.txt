@@ -1,0 +1,11 @@
+2026-11-27 {'aa': 4.34, 'bbb': 10.18, 'ktb3': 3.685}
+Equil. = ampliación de equilibrio (pb); pant. = pantalla
+Cal.    Difer.   Tasa   Precio(pant.) +100 pb  Equil.(pant.)
+AA-     65.5pb  1.09%  96.527(96.527)  -4.33%   35.1(35 bp)
+BBB-   649.5pb 10.83%  76.222(76.222)  -3.45%  395.1(395 bp)
+Tasa de riesgo AA- con recuperación de 0, 40 y 60%: 0.65% 1.09% 1.64%
+Prima restante AA- (pb): manual -55 bp / preajuste 0 bp
+
+Muestra larga de fin de mes
+AA- 323 meses, 21 a 431 pb (máx. en 2008-12), hoy en el percentil 54%
+BBB- 315 meses, 310 a 861 pb (máx. en 2008-12), hoy en el percentil 57%

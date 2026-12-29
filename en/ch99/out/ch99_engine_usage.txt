@@ -1,0 +1,8 @@
+Names exported by the engine 79 · by the shared module 29
+Called by screens as FI.name 52 · not called 27
+Engine names not called: SD, accrued, amortPv, binomCdf, bootstrapPar, coco, coll2, digEls, elsMC, erfc, gauher, impliedBasis, jacobiEig, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, settleSched, solve2, trancheSpread, triW
+Called by screens as FIC.name 23 · not called 6
+Shared names not called: ddStats, durOf, krd, projSet, sum, transCost
+Engine names called by the most screens: bondFracP(18), bondP(11), bond(8), N(7), rng(6), bondFrac(5), brentq(5), cbTree(5)
+Engine names called by the test file 60
+Names called only by the test file, not by screens 19 : accrued, amortPv, bootstrapPar, coco, coll2, digEls, elsMC, impliedBasis, krPrice, mbsPrice, merton, nRebal, oasOf, parDur, pcaEigen, pchip, perpValue, sampTE, trancheSpread

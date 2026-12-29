@@ -1,0 +1,16 @@
+Factor shares 87.5% / 9.4% / 1.4% / 0.8% | portfolio risk shares 83.7% / 14.9% / 0.6%
+Cosine of parallel shift and first factor 0.987
+Face sold (per 100 of portfolio): duration hedge 10y 128.9 | PCA 2y -140.3, 10y 143.7
+  No hedge  std dev 41.0bp  worst  -131.8bp (2026-03-20)
+  Duration  std dev 11.9bp  worst   -31.8bp (2026-07-29)
+  PCA       std dev  9.1bp  worst   -34.7bp (2026-02-11)
+Screen result cells 87.48% / 98.25% / 16.30% / 24.01% / -1.00% | max difference 7e-16
+Out of sample 225 days, estimation window 60 days
+  Duration  std dev 12.5bp  worst   -32.8bp (2026-07-29)
+  PCA       std dev 10.0bp  worst   -41.7bp (2026-02-11)
+Out of sample 225 days, estimation window 120 days
+  Duration  std dev 12.5bp  worst   -32.8bp (2026-07-29)
+  PCA       std dev  9.9bp  worst   -37.2bp (2026-02-11)
+Out of sample 225 days, estimation window 250 days
+  Duration  std dev 12.5bp  worst   -32.8bp (2026-07-29)
+  PCA       std dev 10.2bp  worst   -39.5bp (2026-02-11)

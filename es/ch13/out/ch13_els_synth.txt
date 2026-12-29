@@ -1,0 +1,15 @@
+[1] Pagos por fecha 72.25% 11.41% 5.25% 2.85% 1.96% 6.28%
+[2] Vol.  Antic.   Toque  T.vig.   Pérd.   Valor C.justo
+     25%   93.7%   22.2%    8.8%    4.9%  100.65   7.04%
+     40%   85.2%   50.6%   23.6%   12.7%   95.06  15.25%
+     60%   76.7%   72.7%   39.6%   21.4%   86.91  28.56%
+[3] Precio al vencimiento en trayectorias con pérdida: mínimo 18.1%, promedio 49.3%, máximo 64.9%
+[4] Knock-in / toque / pérdida (volatilidad 25%)
+     50%   9.54%   3.74%
+     60%  22.18%   4.92%
+     70%  38.29%   4.92%
+     80%  57.66%   4.92%
+[5] Step-down / pago anticipado / pérdida / cupón justo
+    0 pp   87.9%   9.26%  10.65%
+    5 pp   93.7%   4.92%   7.04%
+    8 pp   96.8%   1.82%   4.67%

@@ -1,0 +1,10 @@
+Real 98.121 nominal 109.895 equilibrio 2.470%
+Ajuste del principal 28.0
+Inflación 1.00%: frente al bono nominal -1.49 pp
+Inflación 2.47%: frente al bono nominal +0.00 pp
+Inflación 2.50%: frente al bono nominal +0.03 pp
+Inflación 4.00%: frente al bono nominal +1.55 pp
+Si el rendimiento real cambia en 1 año (inflación 2.5%, tenencia de 1 año)
+1.2%: valor hoy 98.12, rendimiento a 1 año +3.73%
+1.6%: valor hoy 94.48, rendimiento a 1 año +0.27%
+2.0%: valor hoy 90.98, rendimiento a 1 año -3.06%

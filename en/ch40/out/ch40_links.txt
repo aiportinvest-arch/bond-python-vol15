@@ -1,0 +1,12 @@
+  Markets & data 16: Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q13
+  Bond products 36: R03
+  Risk management 14: Q12 R01
+  Portfolio & performance 8:
+  Portfolio design 8: Q01 Q02
+  Evidence & guide 2:
+Links 290 | links to missing screens 0 | mutual pairs 41
+Most linked screens C01(18) A01(17) A04(15) D01(12) C02(12)
+Screens no one links to A06 A13 A21 A26 A31 B04 B06 D06 D07 E01 P06 Q05 Q08 Q09 Q10 Q11 Q12 Q13 R03
+Screens reached from A01: 18
+Screens reached from D06: 19
+Screens reached from Q13: 46

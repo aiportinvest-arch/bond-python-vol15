@@ -1,0 +1,19 @@
+20261127, CD 3.40%, KRW per contract
+Fut  Settle  SpotTh  GrossBas  ScrCarry  YldCarry
+ 3y  103.69  103.70    -6,840   +84,823   +17,123
+ 5y  105.80  105.71   +88,271   +80,882   +20,496
+10y  109.67  109.60   +69,022   +73,274   +27,430
+3y gross basis, 245 trading days: -0.66 to +0.15, mean -0.25
+
+Futures settlement, daily return correlation (240 trading days): 3, 5, 10, 30y
+    1.00  0.52  0.94  0.76
+    0.52  1.00  0.55  0.52
+    0.94  0.55  1.00  0.84
+    0.76  0.52  0.84  1.00
+
+Underlying spot, daily return correlation (240 trading days): 3, 5, 10, 30y
+    1.00  0.95  0.90  0.74
+    0.95  1.00  0.94  0.81
+    0.90  0.94  1.00  0.87
+    0.74  0.81  0.87  1.00
+Days with trades: 3y KTB 100%, 5y KTB 25%, 10y KTB 100%, 30y KTB 99%

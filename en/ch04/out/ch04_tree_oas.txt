@@ -1,0 +1,16 @@
+  Shift  Straight  Callable  (change)
+ -100bp   108.940   101.795   +4.67%  +1.58%
+  -25bp   105.274   100.685   +1.15%  +0.47%
+   +0bp   104.082   100.210   +0.00%  +0.00%
+  +25bp   102.903    99.719   -1.13%  -0.49%
+ +100bp    99.452    97.771   -4.45%  -2.43%
+Straight effective duration 4.56, convexity 21.9
+Callable effective duration 1.93, convexity -25.2
+
+  Vol  Callable Call val  OAS (price 100)
+0.2%    100.883    3.199     72.6bp
+0.5%    100.814    3.268     49.5bp
+1.0%    100.210    3.871     10.9bp
+2.0%     98.506    5.576    -66.8bp
+
+Putable (3% coupon): 95.198 → 99.487

@@ -1,0 +1,9 @@
+Same every month, 6%: before fees 6.0000%, after 48.5bp
+  multiply 5.4859%, subtract monthly 5.4895%, subtract at year-end 5.5150%
++5%, −4% alternating: before fees 4.8970%, after 48.5bp
+  multiply 4.3883%, subtract monthly 4.3909%, subtract at year-end 4.4120%
+Sum of fee components 48.5 bp
+Fee, 1y −2.58%, 1y +6%, share lost over 10y
+   0.0bp -2.58% +6.00% 0.00%
+  24.0bp -2.81% +5.75% 2.37%
+  48.5bp -3.05% +5.49% 4.75%

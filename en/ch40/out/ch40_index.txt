@@ -1,0 +1,86 @@
+ID   Ch      Inp  KPI  Pan  Cht  Tbl  Name
+A01  2,3,39    9    8    6    4    1  Government bonds
+A02  3         6    4    5    3    2  Municipal bonds
+A03  3         7    4    5    2    2  Agency (special) bonds
+A04  5         7    7    6    5    1  Corporate bonds
+A05  6         7    4    5    3    1  Foreign bonds
+A06  7         6    4    5    4    1  Inflation-linked bonds
+A07  7         8    4    5    3    1  Floating-rate notes
+A08  8         6    4    5    3    1  Perpetual hybrid capital
+A09  8         6    4    5    3    1  Subordinated bonds
+A10  9        15    7    5    3    2  Convertible bonds
+A11  10        9    5    5    4    1  Bonds with warrants
+A12  10        7    5    5    3    1  Exchangeable bonds
+A13  11        8    6    5    3    2  Redeemable convertible preferred
+A15  8         9    5    5    3    1  CoCo bonds (AT1)
+A16  8         6    5    4    3    1  Hybrid comparison
+A17  12        6    4    4    3    1  Covered bonds
+A18  13       12    5    5    4    1  ELS / DLS notes
+A20  14        6    5    5    4    1  Principal-protected notes
+A21  18        6    5    4    3    1  Credit-linked notes
+A22  15        6    5    5    3    1  Mortgage-backed securities
+A23  15        7    4    4    2    1  ABS & PF securitisation
+A24  16        8    5    4    4    1  CDO / CLO tranches
+A25  17        7    6    4    3    1  Credit default swaps
+A26  18        6    4    4    3    1  Total return swaps
+A27  17        6    5    4    3    1  CDS indices
+A28  18        6    4    6    4    3  Nth-to-default CDS
+A29  19        8    5    5    4    1  Interest rate swaps
+A30  19        7    5    5    4    1  Currency & FX swaps
+A31  19        5    4    4    3    1  Repackaging & asset swaps
+A32  18        5    4    4    3    1  Credit swaptions
+A33  4         6    6    4    3    1  Callable bonds & OAS
+A34  20        8    7    7    4    2  Treasury futures
+A35  20        6    5    5    3    2  Repo & money market
+A36  5         6    4    4    3    1  Financial bonds
+A37  19        8    4    4    3    1  Interest-rate options
+B01  1         7    3    6    3    2  Product map
+B02  2         5    4    4    4    1  Treasury curve replay
+B04  2         3    4    4    3    1  Global curves replay
+B05  5         4    4    5    5    1  Credit spread replay
+B06  9,13      3    3    4    2    2  Mezzanine & structured market
+B07  6         4    4    3    2    1  FX futures & basis
+C01  21        9    5    8    6    2  Interest-rate risk
+C02  23       11    6    7    6    1  Credit risk
+C03  24        6    5    6    4    2  Rating migration & credit VaR
+C04  25        6    3    5    4    1  Liquidity risk
+C05  25        6    4    4    3    1  FX risk & hedge cost
+C06  26        5    4    5    2    3  Concentration
+C07  26        6    6    7    4    2  VaR & ES
+C08  26        5    4    6    4    2  Stress scenarios
+C09  27        8    5    5    4    1  CVA & XVA lab
+C10  27        6    5    4    3    1  Regulatory exposure
+C11  28       11    2    4    1    2  Limit monitoring
+C12  22        9    5    8    6    4  PCA curve risk
+D01  29       10    6    6    4    3  Portfolio construction
+D02  29        6    4    4    4    1  Rebalancing
+D03  33        5    7    5    3    2  Return decomposition
+D04  34        8    5    4    2    2  Performance attribution
+D05  34        7    9    5    2    2  Versus benchmark
+D06  36        6    6    4    3    1  Duration matching
+D07  37        4    4    4    3    1  Index replication
+D08  35        5    3    4    2    2  Performance report
+E01  38        2    5    3    2    1  Evidence & checks
+E02  38        2    5    4    1    2  Data guide & status
+P01  30        7    6    5    1    2  Market regime
+P02  30       13    6    6    1    4  Regime × type design
+P03  31        9    6    8    2    5  ETF & fund comparison
+P04  31       17    6    6    1    4  Risk dashboard
+P05  35       17    6    8    1    5  Performance evaluation
+P06  30        2    4    3    1    2  Cases by type
+Q01  32       10    6    3    1    2  Issue finder
+Q02  32        8    6    6    3    3  My holdings: input and analysis
+Q03  32        3    5    4    2    2  Maturity and issuance calendar
+Q04  2         2    5    3    1    2  Rates dashboard
+Q05  20        4    5    4    1    3  Treasury futures correlation
+Q06  5         2    5    3    0    3  Yield table by type and maturity
+Q07  15        2    5    3    1    2  Securitised debt overview
+Q08  5         1    5    3    1    2  ESG bonds overview
+Q09  31        2    5    3    1    2  Bond ETF dashboard
+Q10  3         2    5    3    2    1  Trading distribution
+Q11  3         1    2    4    0    2  Treasury auction results
+Q12  24        3    5    4    1    2  Credit rating and default guide
+Q13  1         1    4    5    3    4  Issuance market summary
+R01  29       14    5    4    2    2  Curve scenario set
+R03  2         8    5    3    1    2  Settlement price and yield converter
+Screens 84 | total inputs, KPIs, panels, charts, tables 548 409 396 234 146

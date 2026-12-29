@@ -1,0 +1,14 @@
+[1] Duración 7.988, convexidad 132.0, brecha +1.69
+    Aportes 0.48(6%), 1.12(14%), 2.04(26%), 4.35(54%)
+[2] Choque +100: cambio (pb) a 0.5, 2, 5, 10 y 30 años y resultado
+  paralelo   +100  +100  +100  +100  +100   -7.38%
+  rotación    -31   -20    +0   +34  +169   -6.64%
+  mariposa    -64   -76  -100   -60  +100   -1.08%
+[3] Choque paralelo: exacto / aprox. orden 1 / aprox. orden 2
+  -200pb  +19.09%  +15.98%  +18.61%
+  -100pb   +8.70%   +7.99%   +8.65%
+  +100pb   -7.38%   -7.99%   -7.33%
+  +200pb  -13.70%  -15.98%  -13.34%
+[4] Cartera con brecha 0: 2, 5 y 10 años 29.5% c/u, 30 años 11.5%
+  paralelo  activo -5.92 - pasivo -6.30 = patrimonio +0.38
+  rotación  activo -3.48 - pasivo -0.85 = patrimonio -2.63

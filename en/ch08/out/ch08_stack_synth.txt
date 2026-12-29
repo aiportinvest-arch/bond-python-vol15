@@ -1,0 +1,11 @@
+deferral 0%: call 97.86 extended 87.60 expected 94.79 vs call -3.08
+deferral 50%: call 97.86 extended 64.51 expected 87.86 vs call -10.01
+CoCo 0% 104.21 5% 99.00 10% 93.79 20% 83.37
+seniority recovery 60% 80bp recovery 40% 120bp recovery 20% 160bp
+Four layers (bp): senior sub perp CoCo
+  start values: 60.0 112.5 160.5 202.5
+  hazard rate 3%: 120.0 225.0 273.0 357.0
+  sub recovery 0%: 60.0 150.0 198.0 240.0
+  extension 0%: 60.0 112.5 112.5 154.5
+  trigger 20%: 60.0 112.5 160.5 328.5
+  hazard rate 0.2%: 8.0 15.0 63.0 77.0

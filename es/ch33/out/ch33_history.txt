@@ -1,0 +1,16 @@
+[Diario, 63 ruedas] 413 ventanas, 2025-01-02 a 2026-11-27
+  Media: carry+rolldown +1.04%, tasa -0.38%, negativas 33.4%
+  Desv. est. del cambio de tasa 33bp, mínimo 2026-06 -2.77% (+92bp)
+[Fin de mes, 3 meses] 440 ventanas, 1990-01-31 a 2026-11-27
+  Media: carry+rolldown +1.11%, tasa +0.10%, negativas 30.2%
+  Desv. est. del cambio de tasa 51bp, mínimo 2022-07 -5.81% (+157bp)
+[Por rendimiento inicial] ventanas, carry+rolldown, negativas, mínimo
+  0-1%    40 +0.35% 50% -2.65%
+  1-3%   139 +0.76% 34% -5.81%
+  3-5%   137 +1.14% 31% -3.63%
+  5-10%  124 +1.72% 19% -5.03%
+[Curva invertida, 64 ventanas] carry+rolldown: pantalla +1.14%, pendiente sin ajustar +1.09%
+[Pantalla D03] +1.000% +0.198% -1.276% +0.425% +0.005% +0.350% +0.002%
+  1994-01 → 1994-04 +162bp +1.54% -6.82% -5.03% Peor de 1994
+  2008-02 → 2008-05 +91bp +0.96% -3.93% -2.89% Peor de 2008
+  2022-07 → 2022-10 +157bp +0.67% -6.76% -5.81% Peor de 2022

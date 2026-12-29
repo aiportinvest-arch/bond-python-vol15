@@ -1,0 +1,19 @@
+Benchmark 4.60%, portfolio 4.60%
+Allocation, selection, interaction
+-0.210% +0.200% +0.050% Govt
++0.010% +0.200% -0.050% Corporate
++0.000% -0.200% +0.000% Other
+-0.200% +0.200% -0.000% Total
+|alloc|  0.0019999999999999992
+|select| 0.0020000000000000018
+  Govt      selection +0.0019999999999999992
+  Corporate selection +0.0020000000000000018
+  Other     selection -0.0019999999999999992
+Excess, allocation, selection, interaction
++0.200% -0.200% +0.400% -0.000% Other return 9%
++0.200% +0.000% +0.200% +0.000% weights at benchmark
+-0.200% -0.200% +0.000% +0.000% returns at benchmark
+Parallel, twist, butterfly, credit, residual
++0.100% +0.015% +0.005% -0.100% -0.020% 0.5y -20bp
+-0.500% -0.075% -0.025% -0.100% +0.700% 0.5y +100bp
++0.000% +0.000% +0.000% -0.100% +0.100% 0y -20bp

@@ -1,0 +1,8 @@
+Band  Count  Cost(bp)  Return   Max drift(pp)
+±0.5  5      0.30      +4.954%  0.73
+±1    2      0.21      +4.960%  1.08
+±2    0      0.00      +4.915%  1.08
+±99   0      0.00      +4.915%  1.08
+±1 rebalancing dates 2025-04-08 2025-05-13
+250 days: ±1 -1.81% (rebalances: 0), hold -1.81%
+750 days: ±1 +12.66% (rebalances: 3), hold +12.65%

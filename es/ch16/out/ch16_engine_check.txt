@@ -1,0 +1,7 @@
+Motor (bp): 1,714.5 347.8 98.4 30.3 4.1
+Suma de pérdidas por tramo 0.02238890, pérdida del pool 0.02238890
+Pico de 3-6%: 374.1 bp con correlación de 29%; desde 48%, bajo el valor inicial
+Nodos  corr 15% corr 60% corr 90%   (tramo 3-6%, bp)
+   20     347.7    309.9    167.8
+   60     347.8    311.4    208.7
+  120     347.8    313.9    176.3

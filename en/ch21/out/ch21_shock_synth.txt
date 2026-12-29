@@ -1,0 +1,14 @@
+[1] Duration 7.988, convexity 132.0, gap +1.69
+    Shares 0.48(6%), 1.12(14%), 2.04(26%), 4.35(54%)
+[2] +100: change (bp) at 0.5, 2, 5, 10, 30y; portfolio P&L
+  parallel   +100  +100  +100  +100  +100   -7.38%
+  twist       -31   -20    +0   +34  +169   -6.64%
+  butterfly   -64   -76  -100   -60  +100   -1.08%
+[3] Parallel shock: exact / 1st-order / 2nd-order approx.
+  -200bp  +19.09%  +15.98%  +18.61%
+  -100bp   +8.70%   +7.99%   +8.65%
+  +100bp   -7.38%   -7.99%   -7.33%
+  +200bp  -13.70%  -15.98%  -13.34%
+[4] Zero-gap portfolio: 2, 5, 10y 29.5% each, 30y 11.5%
+  parallel  assets -5.92 - liabilities -6.30 = equity +0.38
+  twist     assets -3.48 - liabilities -0.85 = equity -2.63

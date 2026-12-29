@@ -1,0 +1,10 @@
+Call 10.144 × 0.8333 = warrant 8.453
+Bond 94.45 total 102.90 (bond discounted at risk-free 3% only: 97.17)
+Breakeven stock price at maturity 65.1
+At maturity 75: price after exercise 71.67, payoff 16.67, formula 16.67
+At maturity 100: price after exercise 92.50, payoff 37.50, formula 37.50
+Warrant count (in ten thousands of shares): factor only / iterated with warrant value
+  0: 10.14 / 10.14
+  20: 8.45 / 9.41
+  50: 6.76 / 8.56
+  100: 5.07 / 7.52

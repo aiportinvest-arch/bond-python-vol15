@@ -1,0 +1,11 @@
+Call 10.144 × 0.8333 = warrant 8.453
+Bono 94.45 total 102.90 (bono descontado solo al 3% sin riesgo: 97.17)
+Precio de la acción de equilibrio al vencimiento 65.1
+Vencimiento 75: acción tras ejercicio 71.67, pago 16.67, fórmula 16.67
+Vencimiento 100: acción tras ejercicio 92.50, pago 37.50, fórmula 37.50
+Número de warrants (en decenas de miles de acciones):
+solo con el factor / iterando con el valor del warrant
+  0: 10.14 / 10.14
+  20: 8.45 / 9.41
+  50: 6.76 / 8.56
+  100: 5.07 / 7.52

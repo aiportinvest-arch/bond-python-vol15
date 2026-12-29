@@ -1,0 +1,19 @@
+Duración 5.5 años (3-7) Normal
+Emisor 8.5/10%  utilización 85%  Alerta
+Grupo 12/15%  utilización 80%  Alerta
+BBB o menor 10.5/10%  utilización 105%  Incumplimiento
+
+Pérdida por choque (cientos de millones de KRW)
+Choque          Actual  Límite
+Emisor            51.0    60.0
+Grupo             72.0    90.0
+BBB o menor        6.3     6.0
+Tasas +100 pb     55.0    70.0
+Suma simple 184.3 (18.4%), todo en el límite 226.0
+Si el mayor emisor pertenece al mayor grupo: 133.3
+
+Límites según la pérdida tolerada
+ Pérdida  Emisor/grupo  BBB o menor    Duración
+      3%          5.0%        50.0%      3 años
+      5%          8.3%        83.3%      5 años
+     10%         16.7%       100.0%     10 años

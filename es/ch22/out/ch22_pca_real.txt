@@ -1,0 +1,16 @@
+Proporción por factor 87.5% / 9.4% / 1.4% / 0.8% | del riesgo de la cartera 83.7% / 14.9% / 0.6%
+Coseno entre desplazamiento paralelo y primer factor 0.987
+Nominal vendido (por 100 de cartera): cobertura de duración, 10 años 128.9 | PCA, 2 años -140.3, 10 años 143.7
+  Sin cobertura  desv. est. 41.0bp  peor  -131.8bp (2026-03-20)
+  Duración       desv. est. 11.9bp  peor   -31.8bp (2026-07-29)
+  PCA            desv. est.  9.1bp  peor   -34.7bp (2026-02-11)
+Resultados en pantalla 87.48% / 98.25% / 16.30% / 24.01% / -1.00% | diferencia máxima 7e-16
+Fuera de muestra: 225 días, ventana de estimación: 60 días
+  Duración       desv. est. 12.5bp  peor   -32.8bp (2026-07-29)
+  PCA            desv. est. 10.0bp  peor   -41.7bp (2026-02-11)
+Fuera de muestra: 225 días, ventana de estimación: 120 días
+  Duración       desv. est. 12.5bp  peor   -32.8bp (2026-07-29)
+  PCA            desv. est.  9.9bp  peor   -37.2bp (2026-02-11)
+Fuera de muestra: 225 días, ventana de estimación: 250 días
+  Duración       desv. est. 12.5bp  peor   -32.8bp (2026-07-29)
+  PCA            desv. est. 10.2bp  peor   -39.5bp (2026-02-11)

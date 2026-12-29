@@ -1,0 +1,11 @@
+N.º de bonos 5 10 20 40 80 120 200
+plazo 5.12 2.88 1.91 1.20 0.73 0.49 0.00
+sector 4.61 2.72 1.80 1.20 0.73 0.49 0.00
+plazo×sector 4.61 2.72 1.80 1.20 0.73 0.49 0.00
+azar 6.06 4.58 2.99 1.66 1.17 0.92 0.00
+40 bonos al azar, 200 semillas: mediana 1.99, 5~95% 1.46~2.61
+Casos por debajo de estratificar por plazo: 1
+Al cambiar el factor de estrato (plazo / semilla 9 / mediana de 40 semillas)
+  0bp 1.20 / 1.09 / 1.12
+  40bp 1.20 / 1.26 / 1.38
+  100bp 1.20 / 1.89 / 2.37

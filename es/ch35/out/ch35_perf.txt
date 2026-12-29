@@ -1,0 +1,18 @@
+52 semanas 2025-12-01 ~ 2026-11-23
+Antes de costos -0.11%, después de costos -0.35%
+Rend. del índice, exceso anual, tracking error, ratio de información
+  -2.21% +1.79% 2.97% +0.60 Aseguradora (IEF)
+  +2.96% -3.22% 3.09% -1.04 Casa de bolsa (CD KR)
+  -0.50% +0.12% 1.78% +0.07 Gestora (Agregado KR A)
+  -1.04% +0.67% 2.28% +0.30 Fondo de pensiones (TIP)
+  +1.82% -2.11% 2.19% -0.97 Particular (SHY)
+Rebalanceo: semanal -0.356%, 13 semanas -0.354%, ninguno -0.370%
+[Atribución por asignación] +0.43 +0.32 +0.47 +0.52 +0.40 -0.06
+  suma +2.08%, diferencia acumulada antes de costos +2.10%
+[Efecto tasas] Tesoro coreano a 3 años +58bp,
+  diferencia de duración -2.85 años
+  inicio 2025-12 (pantalla): EE. UU. 10 años +76bp,
+    cartera -3.02%, IEF -5.52%, diferencia +2.50%
+  inicio 2025-11 (fin de mes previo): EE. UU. 10 años +92bp,
+    cartera -3.43%, IEF -6.69%, diferencia +3.26%
+[Pantalla] -0.35% -2.21% +1.79% +2.97% 0.60

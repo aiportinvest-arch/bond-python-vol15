@@ -1,0 +1,14 @@
+Exposición esperada [132.38, 186.65]
+Pérdida si hay default [92.665, 130.652]
+Sin riesgo 90.48 - CVA 5.773 = 84.71
+Pérdida media en default 115.46
+Prob. de default x2      11.546
+Recuperación 0% / 60%    8.247 / 3.299
+Volatilidad 10% / 40%    3.986 / 7.000
+Umbral de colateral 200  5.773
+Umbral de colateral 180  5.633
+Umbral de colateral 130  4.550
+Umbral de colateral  50  1.750
+Umbral de colateral   0  0.000
+Neteo, método de pantalla (resta a la media)  4.981
+Neteo, strike trasladado a 1,525              5.316

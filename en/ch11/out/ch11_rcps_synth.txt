@@ -1,0 +1,12 @@
+[1] redemption 103.20  conversion 95.26  IRR 9.1393%  break-even 13.0
+[2] redemption right off: price 12 6.27%, price 6 -15.66%
+[3] redemption year / IRR at 130% / amount needed for 9.14%
+    1y   30.00%   109.1%
+    3y    9.14%   130.0%
+    5y    5.39%   154.8%
+    7y    3.82%   184.4%
+[4]   vol  redeem   call   total P(conv)    right
+     0.1%  103.20   0.00  103.20    0.0%     7.94
+    20.0%  103.20  10.03  113.23   34.3%    17.97
+    40.0%  103.20  23.09  126.29   32.2%    31.03
+    80.0%  103.20  46.87  150.06   22.6%    54.80

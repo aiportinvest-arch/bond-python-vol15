@@ -1,0 +1,20 @@
+[P03] Acumulado, volatilidad, caída máx., duración±error (n)
+-0.4% 4.2% -5.2% 4.51±0.19 (244) Agregado KR A
+-0.0% 4.3% -5.2% 4.93±0.30 (244) Agregado KR B
++2.5% 0.2% -0.0% 0.20±0.20 (244) Corto plazo KR
++3.0% 0.2% -0.0% 0.02±0.03 (244) CD KR
+-0.6% 4.2% -4.6% 5.81±0.19 (36) AGG
+-2.4% 5.7% -6.0% 7.19±0.44 (36) LQD
+[P04] 52 semanas, 2025-12-01 a 2026-11-23
+Peso, parte del riesgo
+ 25%  27.3% Agregado KR A
+ 15%  17.9% Agregado KR B
+ 10%   0.2% Corto plazo KR
+ 10%   0.0% CD KR
+ 25%  30.9% AGG
+ 15%  23.7% LQD
+Volatilidad 3.09% (promedio por separado 3.45%), duración 4.42
+VaR 95% 0.68%, ES 0.85% (3 semanas)
+[Q09] Duración por grupo: todos / sin datos de tasas de Corea
+Corto plazo 0.68 (3 ETF) / 1.64 (1 ETF)
+Agregado 5.03 (7 ETF) / 5.76 (2 ETF)

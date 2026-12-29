@@ -1,0 +1,10 @@
+Type     Yield  Dur.  Conv  +100bp
+Ladder   3.92%  2.74  11.9  -2.68%
+Barbell  3.91%  3.00  15.3  -2.92%
+Bullet   3.98%  2.78  10.5  -2.72%
+Barbell long-end weight 59%, average edge at ±200bp +0.10pp
+With the longest maturity at 10y
+Ladder   4.16%  4.66  33.5  -4.50%
+Barbell  3.79%  3.00  24.1  -2.88%
+Bullet   3.98%  2.78  10.5  -2.72%
+Barbell long-end weight 29%, average edge at ±200bp +0.27pp

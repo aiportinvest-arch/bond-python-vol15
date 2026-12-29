@@ -1,0 +1,19 @@
+[1] Days: impact + waiting risk = total (total with exact waiting risk)
+   1d 0.479% + 0.238% = 0.717%  (0.891%)
+   2d 0.375% + 0.337% = 0.712%  (0.836%)
+   3d 0.329% + 0.413% = 0.742%  (0.844%)
+   5d 0.283% + 0.533% = 0.816%  (0.895%)
+  10d 0.237% + 0.753% = 0.990%  (1.046%)
+  20d 0.204% + 1.065% = 1.269%  (1.309%)
+[2] Daily volume (KRW 100 million): days and total at 20% participation
+    | unconstrained best days and total
+  50  10d 0.990% | 2d 0.712% (sells 100% of volume per day)
+  20  25d 1.428% | 2d 0.857% (sells 250% of volume per day)
+  10  50d 1.921% | 3d 0.994% (sells 333% of volume per day)
+[3] Redemption: remaining mix / structured share / fire-sale cost
+    / loss to remaining investors
+  10%  [0, 25, 40, 25]  28%  0.007%  0.008%
+  30%  [0, 5, 40, 25]  36%  0.036%  0.051%
+  50%  [0, 0, 25, 25]  50%  0.115%  0.230%
+  70%  [0, 0, 5, 25]  83%  0.211%  0.702%
+  90%  [0, 0, 0, 10]  100%  0.450%  4.498%

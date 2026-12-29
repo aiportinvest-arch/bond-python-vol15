@@ -1,0 +1,10 @@
+By       HHI    Eff.N  Max wt
+Issuer   0.094   10.6  15%
+Sector   0.272    3.7  35%
+Rating   0.320    3.1  42%
+Maturity 0.369    2.7  48%
+
+10-day 99%      Hist VaR/ES     Normal VaR/ES
+Big moves  0%   2.03% / 2.37%   2.08% / 2.40%
+Big moves  2%   2.01% / 2.62%   2.04% / 2.38%
+Big moves  5%   3.14% / 5.10%   2.82% / 3.22%

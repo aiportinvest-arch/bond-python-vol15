@@ -1,0 +1,23 @@
+Portfolio DV01 KRW 25,000,000
+Fut  Yield  Theory   1 lot DV01  Contracts
+ 3y 5.000%  100.00  KRW  27,541      907.7
+ 5y 5.000%  100.00  KRW  43,760      571.3
+10y 5.000%  100.00  KRW  77,946      320.7
+ 3y 3.687%  103.70  KRW  28,781      868.6
+10y 3.835%  109.60  KRW  87,061      287.2
+Residual DV01 (KRW):  908 contracts -6,890  910 contracts -61,971
+
+Short 908 contracts, in KRW hundred million (Conv: total with convexity)
+       Shift         Port    Fut  Total   Conv 30
+      -100bp       +25.00 -25.43  -0.43     +0.32
+       -50bp       +12.50 -12.61  -0.11     +0.08
+       +50bp       -12.50 +12.40  -0.10     +0.09
+      +100bp       -25.00 +24.59  -0.41     +0.34
+
+Repo, amounts in KRW hundred million
+Interest 0.2497, carry +0.0791, break-even rate 4.08%
+   7 days: carry +0.012, a 0.4bp yield rise cuts it to 0
+  30 days: carry +0.053, a 1.9bp yield rise cuts it to 0
+  90 days: carry +0.160, a 5.7bp yield rise cuts it to 0
+ 180 days: carry +0.320, a 11.4bp yield rise cuts it to 0
+Valuation loss on a 50bp rise 1.41; against own money of 2 = 70%

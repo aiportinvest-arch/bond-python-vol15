@@ -1,0 +1,17 @@
+52 weeks, 2025-12-01 to 2026-11-23
+Before costs -0.11%, after costs -0.35%
+Benchmark return, annual excess, tracking error, info ratio
+  -2.21% +1.79% 2.97% +0.60 Insurer (IEF)
+  +2.96% -3.22% 3.09% -1.04 Broker (KR CD)
+  -0.50% +0.12% 1.78% +0.07 Asset mgr (KR Agg A)
+  -1.04% +0.67% 2.28% +0.30 Pension (TIP)
+  +1.82% -2.11% 2.19% -0.97 Retail (SHY)
+Rebalancing: weekly -0.356%, 13 weeks -0.354%, never -0.370%
+[Allocation attribution] +0.43 +0.32 +0.47 +0.52 +0.40 -0.06
+  sum +2.08%, cumulative gap before costs +2.10%
+[Rate effect] Korea 3y +58bp, duration gap -2.85y
+  start 2025-12 (screen): US 10y +76bp,
+    portfolio -3.02%, IEF -5.52%, gap +2.50%
+  start 2025-11 (prior month-end): US 10y +92bp,
+    portfolio -3.43%, IEF -6.69%, gap +3.26%
+[Screen] -0.35% -2.21% +1.79% +2.97% 0.60

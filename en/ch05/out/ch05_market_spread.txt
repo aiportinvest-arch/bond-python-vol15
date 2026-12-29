@@ -1,0 +1,10 @@
+2026-11-27 {'aa': 4.34, 'bbb': 10.18, 'ktb3': 3.685}
+Grade  Spread   Haz.   Price(screen)  +100bp  Breakeven(screen)
+AA-    65.5bp  1.09%  96.527(96.527)  -4.33%   35.1(35 bp)
+BBB-   649.5bp 10.83%  76.222(76.222)  -3.45%  395.1(395 bp)
+AA- hazard rate at recovery 0/40/60%: 0.65% 1.09% 1.64%
+AA- remaining premium (bp): manual -55 bp / preset 0 bp
+
+Long month-end sample
+AA- 323 months 21~431bp (max 2008-12), now at percentile 54%
+BBB- 315 months 310~861bp (max 2008-12), now at percentile 57%

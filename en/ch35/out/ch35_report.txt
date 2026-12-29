@@ -1,0 +1,8 @@
+Monthly returns: 36, last price date 2026-11-27
+Fee 0 / 24 / 48.5bp, AGG, gap after 48.5bp, volatility
+ 6 mo -2.60% -2.71% -2.83% | -0.81% -2.02% 7.24%
+12 mo -2.58% -2.81% -3.05% | -0.61% -2.45% 5.72%
+24 mo +1.52% +1.28% +1.03% | +2.48% -1.46% 5.28%
+36 mo +3.85% +3.60% +3.35% | +3.92% -0.58% 6.50%
+Annualizing 6 months: -2.83% → -5.58%
+12-month windows: 25, ahead in 9, -2.63 to +1.29pp

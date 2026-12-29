@@ -1,0 +1,15 @@
+[1] A13, valores iniciales: 103.20 / 95.26 / rescate / 9.1% / 13.0 / 1.30×
+[2] Panel 05: acción / elección / cobro / TIR / múltiplo
+    6.0 / el rescate / 130.0 / 9.1% / 1.30×
+    9.0 / el rescate / 130.0 / 9.1% / 1.30×
+    12.0 / el rescate / 130.0 / 9.1% / 1.30×
+    15.0 / la conversión / 150.0 / 14.5% / 1.50×
+    18.0 / la conversión / 180.0 / 21.6% / 1.80×
+    24.0 / la conversión / 240.0 / 33.9% / 2.40×
+[3] Cambio de entradas: elección / TIR / frontera / múltiplo
+    Sin derecho de rescate: la conversión / 6.3% / 13.0 / 1.20×
+    Rescate a 7 años: rescate / 3.8% / 13.0 / 1.30×
+    Tasa de descuento 15%: rescate / 9.1% / 13.0 / 1.30×
+    Acción 13: rescate / 9.1% / 13.0 / 1.30×
+    Dividendo 5%: rescate / 13.7% / 13.0 / 1.45×
+    Acción 40, razón 20, 1 año: la conversión / — / 6.5 / 8.00×

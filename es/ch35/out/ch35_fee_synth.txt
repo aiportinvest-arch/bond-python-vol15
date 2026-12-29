@@ -1,0 +1,9 @@
+6% parejo cada mes: antes de comisión 6.0000%, tras 48.5bp
+  multiplicando 5.4859%, resta mensual 5.4895%, resta a fin de año 5.5150%
++5%, −4% alternados: antes de comisión 4.8970%, tras 48.5bp
+  multiplicando 4.3883%, resta mensual 4.3909%, resta a fin de año 4.4120%
+Suma de las partes de la comisión 48.5 bp
+Comisión, 1 año −2.58%, 1 año +6%, parte perdida en 10 años
+   0.0bp -2.58% +6.00% 0.00%
+  24.0bp -2.81% +5.75% 2.37%
+  48.5bp -3.05% +5.49% 4.75%

@@ -1,0 +1,21 @@
+Tesoro a 1 año 3.70%, ampliación de equilibrio 8.3pb
++  0pb   4.00%  pantalla 4.00%
++ 10pb   3.63%  pantalla 3.63%
++ 25pb   3.08%  pantalla 3.08%
++ 50pb   2.18%  pantalla 2.18%
++100pb   0.39%  pantalla 0.39%
++200pb  -3.07%  pantalla -3.07%
+Cuotas iguales: plazo medio 5.00 → 2.63, esta tabla no cambia
+
+N.º Oper.  % volumen Top 10% Tipo
+ 50    49    99.353%    100% Tesoro
+ 50    29     0.031%     58% Municipal
+ 50    25     0.016%     78% Agencias
+ 50    25     0.036%     70% Financiero
+ 50    30     0.214%     95% Corporativo
+ 22    11     0.007%     99% Subordinado
+ 14    10     0.315%     99% Híbrido perpetuo
+ 40     3     0.004%       — Convertible
+ 40     6     0.023%     34% MBS
+ 40     5     0.001%     94% ABS
+De 406 bonos, 193 con operaciones; máximo/mediana 158,833 veces

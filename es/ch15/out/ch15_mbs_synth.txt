@@ -1,0 +1,14 @@
+[1] CPR efectivo 18.40%  WAL 4.56 años  Precio 100.000
+    Duración efectiva 3.60  Convexidad efectiva -120.0
+[2]  Δtasa CPR ef.    WAL  P. MBS   MBS 1a  Bono 1a
+    -200pb  28.60%   2.88  +5.18%  +11.18%  +40.76%
+    -100pb  23.50%   3.56  +3.03%   +9.03%  +21.45%
+      +0pb  18.40%   4.56  +0.00%   +6.00%   +6.00%
+    +100pb  14.10%   5.82  -4.20%   +1.80%   -6.47%
+    +200pb  10.96%   7.17  -9.35%   -3.35%  -16.62%
+[3] Aceleración / CPR efectivo / duración efectiva / convexidad efectiva
+      0%   6.00%   6.89    +85.1
+     10%   9.54%   5.54    -28.3
+     35%  18.40%   3.60   -120.0
+    Convexidad con flujos fijados en 18.40%: +25.4
+[4] Convexidad según la tasa de mercado: 3% -9  5% -87  6% -120  7% -103  8% -38

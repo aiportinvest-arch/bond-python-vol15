@@ -1,0 +1,17 @@
+Precio, interés devengado, duración, resultado no realizado (millones de KRW)
+100.060 0.937 3.87 -20.34 Tesoro
+101.192 1.440 2.43  -6.97 Banco
+100.564 0.410 3.13  +2.31 Corporativo
+ 97.404 0.000 8.74 -25.96 Híbrido
+ 98.053 0.000 5.61 -11.37 Dólar
+Valor de mercado 8,684.8 millones de KRW, duración 4.19 años
+ -352.8 Paralelo +100
+ +374.9 Paralelo −100
+  +56.4 Empinamiento
+  -56.0 Aplanamiento
+  -16.8 Mariposa
+ -104.6 Choque corto
+  -87.3 Choque largo
++100 pb, aproximación por duración -363.5
+Año de call como vencimiento: MD del híbrido 8.74 → 4.33
+  Cartera 3.69 años, +100 pb -313.8

@@ -1,0 +1,7 @@
+752 daily returns, 2023-11-28~2026-11-27
+Chosen weights: SHY 30% IEF 25% TLT 5% LQD 20% MBB 20%
+Annual tracking error (%): first 376 days / last 376 days / all
+  BND only: 0.50 / 0.46 / 0.48
+  IEF only: 1.83 / 1.39 / 1.62
+  Five equal weights: 1.77 / 1.28 / 1.54
+  Chosen weights: 0.56 / 0.46 / 0.51

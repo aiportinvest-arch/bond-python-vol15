@@ -1,0 +1,9 @@
+Before → after restoring: 1y return / duration
+KR Agg A -1.77% → -0.41% / 4.51±0.19 → 4.47±0.15 20251212
+KR Agg B -3.25% → -0.04% / 4.93±0.30 → 4.76±0.17 20261127
+KR Short +0.11% → +2.50% / 0.20±0.20 → 0.07±0.01 20261127
+KR CD +2.63% → +2.97% / 0.02±0.03 → 0.00±0.01 20261127
+Weekly correlation: before → after restoring
+KR Agg A · KR Agg B 0.71 → 0.99
+KR Short · KR CD 0.98 → 0.29
+KR Agg B · KR Short 0.59 → 0.46

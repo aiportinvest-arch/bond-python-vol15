@@ -1,0 +1,12 @@
+  Mercado y datos 16: Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 Q13
+  Productos de renta fija 36: R03
+  Gestión de riesgos 14: Q12 R01
+  Cartera y desempeño 8:
+  Diseño de cartera 8: Q01 Q02
+  Fundamentos y guía 2:
+Enlaces 290 | Enlaces a pantallas inexistentes 0 | Pares recíprocos 41
+Pantallas más enlazadas C01(18) A01(17) A04(15) D01(12) C02(12)
+Pantallas a las que ninguna enlaza A06 A13 A21 A26 A31 B04 B06 D06 D07 E01 P06 Q05 Q08 Q09 Q10 Q11 Q12 Q13 R03
+Pantallas alcanzables desde A01: 18
+Pantallas alcanzables desde D06: 19
+Pantallas alcanzables desde Q13: 46

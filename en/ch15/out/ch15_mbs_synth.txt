@@ -1,0 +1,14 @@
+[1] Actual CPR 18.40%  WAL 4.56y  price 100.000
+    effective duration 3.60  effective convexity -120.0
+[2]  shift     CPR    WAL  MBS px   1y MBS  1y bond
+    -200bp  28.60%   2.88  +5.18%  +11.18%  +40.76%
+    -100bp  23.50%   3.56  +3.03%   +9.03%  +21.45%
+      +0bp  18.40%   4.56  +0.00%   +6.00%   +6.00%
+    +100bp  14.10%   5.82  -4.20%   +1.80%   -6.47%
+    +200bp  10.96%   7.17  -9.35%   -3.35%  -16.62%
+[3] Speed-up / actual CPR / eff. duration / eff. convexity
+      0%   6.00%   6.89    +85.1
+     10%   9.54%   5.54    -28.3
+     35%  18.40%   3.60   -120.0
+    convexity, cash flows frozen at 18.40% +25.4
+[4] Convexity by market yield: 3% -9  5% -87  6% -120  7% -103  8% -38

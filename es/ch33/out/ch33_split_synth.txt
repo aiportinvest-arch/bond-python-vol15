@@ -1,0 +1,14 @@
+Carry +1.000% Rolldown +0.198% Tasa -1.276% Spread +0.425% Convexidad +0.005%
+Suma +0.352%, revaluación +0.350%, residuo +0.0023%
+Suma, revaluación, residuo, rolldown
+ +4.007%  +4.000% +0.007% +0.729% Tenencia 1 año
+ +0.139%  +0.139% +0.000% -0.015% Pendiente 0
+ -2.537%  -2.548% +0.012% +0.198% Tasa +100bp
+ +6.015%  +6.032% -0.016% +0.198% Tasa −100bp
+-10.529% -10.623% +0.094% +0.198% Tasa +200, spread +100
+ +0.846%  +0.844% +0.002% +0.584% Rendimiento inicial 6%
+Alza de tasa de equilibrio (cambio de spread 0)
+  0.25 años: fórmula de la pantalla 28.5bp, revaluación 28.3bp
+  0.5 años: fórmula de la pantalla 60.1bp, revaluación 59.5bp
+  1 año: fórmula de la pantalla 130.3bp, revaluación 133.1bp
+Sin restar el interés devengado: precio +0.99%, con carry +1.99%

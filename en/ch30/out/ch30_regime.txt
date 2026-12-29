@@ -1,0 +1,14 @@
+2026-11-27 10y +19bp, slope +25bp, AA- -2bp, HYG/IEF -2.2%
+440 months, in several regimes: 91
+Regime months | IEF next 3 months: mean / worst / up (n)
+①Rising   56 | +1.7% / -5.1% / 76% (34)
+②Falling  70 | +1.0% / -5.2% / 69% (35)
+③Flat    111 | +1.0% / -9.3% / 60% (73)
+④Steep   139 | +1.5% / -5.0% / 72% (100)
+⑤Spread   37 | +2.1% / -5.0% / 68% (34)
+⑥Stable  131 | -0.2% / -8.4% / 46% (91)
+③ counted as unbroken runs: 15
+Slope cutoff  0bp: ③  50 months, now ⑥
+Slope cutoff 24bp: ③ 107 months, now ⑥
+Slope cutoff 25bp: ③ 111 months, now ③
+Slope cutoff 50bp: ③ 166 months, now ③

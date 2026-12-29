@@ -1,0 +1,12 @@
+[1] CD 3.40% - SOFR 3.95% → hedge P&L per year -0.55%
+[2] hedge ratio / worst month / bottom 5% / best month / total vol
+    0% -8.46% -4.93% +6.85% 10.88%
+   50% -4.25% -2.49% +3.40% 7.10%
+   88% -1.02% -0.61% +0.75% 5.88%
+  100% -0.05% -0.05% -0.05% 6.00%
+Screen: 10.35%, 7.10%, 88.41%, -0.28% | max diff 3e-17
+[3] FX vol: USD 10.35%, EUR 10.04%, JPY 10.89%
+    Min-vol hedge by correlation: -60% → 65%, -40% → 77%, -20% → 88%, +0% → 100%, +20% → 100%
+[4] Std dev of daily rate changes, last 250 days
+  KTB 3y 4.8bp
+  US 5y  5.1bp

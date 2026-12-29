@@ -1,0 +1,18 @@
+[1] Umbral: cola cercana (pantalla) / desde el mejor / desde el peor
+  BBB | AA  +3.7190 +3.7190 +3.4316
+  BBB | BB  -1.6626 -1.6606 -1.6626
+  BBB | D   -2.9290 -2.8943 -2.9290
+  AAA | AA  -1.2725 -1.2719 -1.2725
+  AAA | A   -2.4135 -2.4089 -2.4135
+[2] Suma de fila y pérdida esperada a 1 año (%) = migración + default
+  AAA  99.99   0.140 = +0.140 + 0.000
+  AA   99.98   0.172 = +0.164 + 0.008
+  A    99.97   0.226 = +0.198 + 0.028
+  BBB  99.98   0.370 = +0.302 + 0.068
+  BB   99.57   0.760 = +0.496 + 0.264
+  B    99.98   2.085 = +0.665 + 1.420
+  CCC  85.16   7.304 = -3.424 + 10.728
+[3] PD acumulada BBB: filas normalizadas / sin ajustar / 1-(1-p)^n
+  Año  1  0.17%  0.17%  0.17%
+  Año  5  1.56%  1.49%  0.85%
+  Año 10  4.81%  4.42%  1.69%

@@ -1,0 +1,14 @@
+Tranche corr  5% corr 15% corr 30% corr 50% 
+ 0- 3%   2,141.8  1,714.5  1,271.6    856.5 
+ 3- 6%     253.8    347.8    373.9    342.1 
+ 6- 9%      22.8     98.4    169.1    204.4 
+ 9-12%       1.6     30.3     86.0    129.8 
+12-22%       0.0      4.1     26.4     63.8 
+
+3-6%, correlation 15%: A=4.2845 B=0.0187 C=0.1497
+Notional 100 (KRW 100 million units), P&L in KRW 10,000 units
+Columns: screen formula (x4.496), tranche annuity (A+B)
+  corr  5%   +42,258   +41,547
+  corr 15%        +0        +0
+  corr 30%   -11,752   -11,059
+  corr 50%    +2,576    +2,420

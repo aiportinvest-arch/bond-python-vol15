@@ -1,0 +1,25 @@
+P01 rg=US | At month-end 2026-11 the market is in ③ Flat or inverted curve
+P01 fl=20 | At month-end 2026-11 the market is in ⑥ Stable
+P01 rg=KR | At month-end 2026-11 the market is in ⑥ Stable
+
+P02 type        target   port   vol     credit/cap    largest weight
+Insurer           5.00   5.00   3.46%   9.1% / 15%    40.0% / 40%
+Securities firm   3.00   3.00   2.04%   0.0% / 30%    40.0% / 40%
+Asset manager     5.81   5.81   4.04%   12.5% / 40%   40.0% / 40%
+Pension           5.00   5.00   3.46%   9.1% / 20%    40.0% / 40%
+Individual        5.00   5.00   3.46%   9.1% / 15%    40.0% / 40%
+
+P02 insurer, regime chosen by hand
+① Rates rising     target 4.00 y  vol 2.75%  credit/cap 5.0% / 15%
+② Rates falling    target 6.00 y  vol 4.18%  credit/cap 15.0% / 15%
+⑤ Spreads widening target 5.00 y  vol 3.46%  credit/cap 5.0% / 5%
+
+P02 insurer weights (minimum variance)
+  KR aggregate 1 duration 4.51 ± 0.19  vol  3.8%  weight  18.1%
+  KR aggregate 2 duration 4.93 ± 0.30  vol  4.1%  weight  12.2%
+  KR short MSB   duration 0.20 ± 0.20  vol  0.1%  weight  12.7%
+  KR CD rate     duration 0.02 ± 0.03  vol  0.1%  weight   0.0%
+  SHY            duration 1.64 ± 0.15  vol  1.5%  weight   0.0%
+  IEF            duration 7.27 ± 0.18  vol  5.4%  weight   8.0%
+  AGG            duration 5.81 ± 0.19  vol  4.2%  weight  40.0%
+  LQD (credit)   duration 7.19 ± 0.44  vol  5.4%  weight   9.1%

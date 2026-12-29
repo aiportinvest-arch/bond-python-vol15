@@ -1,0 +1,13 @@
+US 10y 4.94% (2026-11-27), KTB 10y 3.835% (11-27)
+  basis    1y hedge hedged UST       vs KTB
+ -100bp      -2.07%      2.87%      -96.3bp
+  -40bp      -1.49%      3.45%      -38.6bp
+    0bp      -1.11%      3.83%       -0.1bp
+KTB - US: -116 to -16bp, 237 trading days
+
+Engine: swap -2.0626, asset swap at price 100 91.9bp
+Cap 0.2132 - floor 1.0560 = -0.8429
+Annuity 1.6858 x (F-K) = -0.8429, normal-model cap 0.2088
+CD 3.40% -> with cap 3.51%, saving -1,066 (unit: ten thousand KRW)
+CD 4.40% -> with cap 3.61%, saving +7,934 (unit: ten thousand KRW)
+CD 5.40% -> with cap 3.61%, saving +17,934 (unit: ten thousand KRW)

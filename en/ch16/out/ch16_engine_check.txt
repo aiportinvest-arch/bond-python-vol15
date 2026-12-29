@@ -1,0 +1,7 @@
+Engine (bp): 1,714.5 347.8 98.4 30.3 4.1
+Sum of tranche losses 0.02238890, pool loss 0.02238890
+3-6% peak: 374.1bp at correlation 29%, below the initial value from 48%
+nodes  corr 15% corr 60% corr 90%   (3-6% tranche, bp)
+   20     347.7    309.9    167.8
+   60     347.8    311.4    208.7
+  120     347.8    313.9    176.3

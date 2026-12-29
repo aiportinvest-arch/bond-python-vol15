@@ -1,0 +1,19 @@
+[1] A22 start values: 4.56y / 100.000 / 3.60 / -120.0 / 100.000
+[2] Pool loss: equity / mezzanine / senior (loss pp, rate)
+      3%: 3.0(60.0%) / 0.0(0.0%) / 0.0(0.0%)
+     12%: 5.0(100.0%) / 7.0(46.7%) / 0.0(0.0%)
+     17%: 5.0(100.0%) / 12.0(80.0%) / 0.0(0.0%)
+     30%: 5.0(100.0%) / 15.0(100.0%) / 10.0(12.5%)
+[3] A23: equity / mezzanine / senior / PF expected loss
+    start values: 100.0% / 46.7% / 0.00% / —
+    excess spread 5%: 100.0% / 13.3% / 0.00% / —
+    mezzanine 5%: 80.0% / 0.0% / 0.00% / —
+    PF on: 100.0% / 46.7% / 0.00% / 0.75%
+    senior 90%, mezzanine 30%: 0.0% / 100.0% / 2.22% / —
+[4] ETFs, public price data: return / max drawdown / low date
+    JAAA: +18.3% / -1.46% / 2025-04-10
+    CLOZ: +25.4% / -5.32% / 2025-04-08
+    MBB: +14.5% / -5.37% / 2026-10-05
+    AGG: +12.4% / -4.82% / 2025-01-13
+    sample 2023-11-28 to 2026-11-27, 753 trading days
+    MBB/AGG 60-trading-day relative return -0.94% to +0.98%

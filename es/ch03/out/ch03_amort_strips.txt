@@ -1,0 +1,15 @@
+       Precio P.medio    Δ 1 pb  Interés  +30 pb
+Único 100.000   5.000    0.0451    20.00   -1.34
+Igual 100.000   2.625    0.0244    10.50   -0.73
+
+STRIP Precio  Durac.    +100 pb  Pieza
+     100.000    8.18     -7.79%  Bono
+      32.703    4.83     -4.66%  Interés
+      67.297    9.80     -9.32%  Principal
+       1.961    0.49     -0.49%  Primer interés
+
+  Aplicado   Precio   +50 pb  Bono de agencia
+      40pb  100.607   -2.39%  Banca pública de fomento
+      50pb  100.000   -2.97%  Empresa pública
+      30pb  101.219   -1.80%  Garantía de empresa pública
+      60pb   99.397   -3.55%  Fondo o entidad pública

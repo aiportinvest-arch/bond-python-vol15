@@ -1,0 +1,17 @@
+Price, accrued, duration, unrealised P&L (KRW million)
+100.060 0.937 3.87 -20.34 KTB
+101.192 1.440 2.43  -6.97 Bank
+100.564 0.410 3.13  +2.31 Corporate
+ 97.404 0.000 8.74 -25.96 Hybrid
+ 98.053 0.000 5.61 -11.37 USD
+Market value KRW 8,684.8 million, duration 4.19 y
+ -352.8 Parallel +100
+ +374.9 Parallel −100
+  +56.4 Steepener
+  -56.0 Flattener
+  -16.8 Butterfly
+ -104.6 Short-end shock
+  -87.3 Long-end shock
++100bp duration approximation -363.5
+Call year as maturity: hybrid MD 8.74 → 4.33
+  Portfolio 3.69 y, +100bp -313.8

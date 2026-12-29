@@ -1,0 +1,11 @@
+2026-11-27 Nota  Spread   Motor   s/(1-R)
+           AA-     65bp     1.06%    1.09%
+          BBB-    649bp    10.58%   10.82%
+AA- fin de mes, 323 meses 2000-01~2026-11: 21~431bp (máximo 2008-12), percentil actual 54%
+
+Índice: tasa de riesgo implícita 0.5721%
+Cambio   Precio  Var. precio  Pantalla (-D x cambio)
+  +0bp  100.271   +0.000   +0.000
+ -25bp  101.397   +1.126   +1.112
++100bp   95.986   -4.285   -4.447
++200bp   92.028   -8.243   -8.895

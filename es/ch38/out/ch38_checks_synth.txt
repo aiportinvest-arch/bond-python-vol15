@@ -1,0 +1,6 @@
+Fórmula correcta
+T11 123.0026 esperado 123 tolerancia 0.5 pasa
+M01 30.8 61.5 123.0 245.9 pasa
+Fórmula sin la prima devengada
+T11 124.2764 esperado 123 tolerancia 0.5 no coincide
+M01 30.8 61.8 124.3 251.1 pasa

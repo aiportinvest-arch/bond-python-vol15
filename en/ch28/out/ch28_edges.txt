@@ -1,0 +1,12 @@
+Duration / Issuer / Group / BBB-and-below
+OK / Warning / Warning / Breach <- Initial values
+OK / Warning / Warning / Warning <- BBB-and-below 10.0%
+OK / Warning / Warning / OK <- BBB-and-below 7.5%
+OK / OK / OK / Breach <- Warning level 90%
+Warning / Warning / Warning / Breach <- Duration 3.4y
+OK / Warning / Warning / Breach <- Duration 6.6y
+OK / Warning / Warning / Warning <- BBB weight and limit 0%
+
+3.4 - 3 = 0.3999999999999999
+7 - 6.6 = 0.40000000000000036
+(7 - 3) * 0.1 = 0.4

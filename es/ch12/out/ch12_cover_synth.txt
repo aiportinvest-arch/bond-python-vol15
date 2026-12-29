@@ -1,0 +1,15 @@
+[1] Colat   Recup.  Difer.  Precio  Pérd.
+      50%    70.0%    60pb   96.89   30.0
+      80%    88.0%    24pb   98.45   12.0
+     100%   100.0%     0pb   99.49    0.0
+     105%   100.0%     0pb   99.49    0.0
+[2] Bono sin riesgo de impago 99.64
+    Recuperación 100%: supervivencia 90.85 + impago 8.64 = 99.49, 3.3pb
+    Sin garantía 40%: supervivencia 90.85 + impago 3.46 = 94.30, 119.1pb
+[3] Recuperación/diferencial (pb) según la caída del valor
+    del colateral en el impago
+              0%        10%        20%        30%
+ 100% 100.0%/  0  94.0%/ 12  88.0%/ 24  82.0%/ 36
+ 105% 100.0%/  0  96.7%/  7  90.4%/ 19  84.1%/ 32
+ 120% 100.0%/  0 100.0%/  0  97.6%/  5  90.4%/ 19
+ 140% 100.0%/  0 100.0%/  0 100.0%/  0  98.8%/  2

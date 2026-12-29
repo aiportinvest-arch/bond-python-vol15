@@ -1,0 +1,24 @@
+DV01 de la cartera: KRW 25,000,000
+Futuro   Rend.   Teór.  DV01 1 contr.    Contr.
+ 3 años 5.000%  100.00  KRW    27,541     907.7
+ 5 años 5.000%  100.00  KRW    43,760     571.3
+10 años 5.000%  100.00  KRW    77,946     320.7
+ 3 años 3.687%  103.70  KRW    28,781     868.6
+10 años 3.835%  109.60  KRW    87,061     287.2
+DV01 restante: 908 contratos KRW -6,890, 910 contratos KRW -61,971
+
+Venta de 908 contratos (cientos de millones de KRW)
+Conv.: total si la convexidad es 30
+      Cambio        Cart.   Fut.  Total     Conv.
+      -100bp       +25.00 -25.43  -0.43     +0.32
+       -50bp       +12.50 -12.61  -0.11     +0.08
+       +50bp       -12.50 +12.40  -0.10     +0.09
+      +100bp       -25.00 +24.59  -0.41     +0.34
+
+Repo (montos en cientos de millones de KRW)
+Interés del repo 0.2497, carry +0.0791, tasa de equilibrio 4.08%
+   7 días: carry +0.012, si la tasa sube 0.4 bp queda en 0
+  30 días: carry +0.053, si la tasa sube 1.9 bp queda en 0
+  90 días: carry +0.160, si la tasa sube 5.7 bp queda en 0
+ 180 días: carry +0.320, si la tasa sube 11.4 bp queda en 0
+Pérdida de valuación si sube 50 bp: 1.41 = 70% del capital propio de 2

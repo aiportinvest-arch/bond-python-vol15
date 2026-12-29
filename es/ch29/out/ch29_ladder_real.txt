@@ -1,0 +1,9 @@
+Fecha de la curva 20261127, bonos candidatos: 46 (con rendimiento negociado: 44)
+  Año 1: vence 2027-12  cupón 2.875%  rend. 3.317%  duración 0.99
+  Año 2: vence 2028-12  cupón 2.750%  rend. 3.499%  duración 1.93
+  Año 3: vence 2029-12  cupón 1.375%  rend. 3.707%  duración 2.90
+  Año 4: vence 2030-12  cupón 1.500%  rend. 3.705%  duración 3.82
+  Año 5: vence 2031-12  cupón 2.375%  rend. 3.752%  duración 4.62
+Escalera     rend. 3.596%  duración 2.85  convexidad 11.5  +100 pb -2.79%  +200 pb -5.47%
+Barbell(55%) rend. 3.558%  duración 3.00  convexidad 14.3  +100 pb -2.93%  +200 pb -5.71%
+Bullet       rend. 3.709%  duración 3.08  convexidad 11.2  +100 pb -3.02%  +200 pb -5.93%

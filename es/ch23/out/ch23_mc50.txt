@@ -1,0 +1,6 @@
+Semilla 7: media, 99%, 99.9% (0.8, 4.8, 7.2)
+Pantalla: 0.8 4.8 7.2
+Valores al 99.9% con semillas 1-20: {6.4: 11, 7.2: 5, 8.0: 4}
+Diario, cambio en 21 días hábiles: desde 2024-10, 487 datos, ampliación máx. 11.3bp (2024-12-24) → -0.51%
+Fin de mes, cambio en un mes: desde 2000-01, 319 datos, ampliación máx. 164.0bp (2008-10-31) → -7.38%
+Máximo del diferencial a fin de mes (431, '2008-12-31')

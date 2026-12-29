@@ -1,0 +1,11 @@
+USD Local 4.94% Cobertura -1.55% Total +3.39%
+EUR Local 3.31% Cobertura -1.55% Total +1.76%
+JPY Local 2.70% Cobertura -1.55% Total +1.15%
+Ventanas de 250 días hábiles con cambio FX > -1.55%
+USD -9.8% ~ +13.4%, 85%, ventanas solapadas: 528, sin solape: 3
+EUR -15.8% ~ +17.2%, 88%, ventanas solapadas: 528, sin solape: 3
+JPY -12.0% ~ +15.2%, 68%, ventanas solapadas: 528, sin solape: 3
+Con la tasa corta de cada divisa (base de -40 pb en todas)
+USD 3.95% → Cobertura -1.550%, Total 3.39%
+EUR 2.445% → Cobertura -0.045%, Total 3.26%
+JPY 1.606% → Cobertura +0.794%, Total 3.50%

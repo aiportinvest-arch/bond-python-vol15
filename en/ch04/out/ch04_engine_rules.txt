@@ -1,0 +1,14 @@
+Engine (50 steps) 104.081579 100.210096 96.937242
+Python (50 steps) 104.081579 100.210096 96.937242
+
+Step  Straight  1/y call  step call  Diff
+  10   104.082   100.199     98.499 1.700
+  50   104.082   100.210     96.937 3.273
+ 100   104.082   100.220     96.759 3.461
+ 250   104.082   100.228     96.645 3.583
+Every-step call plus accrued interest: 100.116
+Test Q5: QuantLib 100.228625 engine (250 steps) 100.228075
+OAS at price 100, every-step call rule: -141.5bp
+
+KTB 3y, 245 trading days, 60-trading-day change -21.0 to +72.3bp
+At the largest fall: straight +0.96%, callable +0.40%

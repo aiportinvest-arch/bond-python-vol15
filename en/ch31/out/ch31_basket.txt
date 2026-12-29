@@ -1,0 +1,20 @@
+[P03] Return, volatility, max drawdown, duration±SE (n)
+-0.4% 4.2% -5.2% 4.51±0.19 (244) KR Agg A
+-0.0% 4.3% -5.2% 4.93±0.30 (244) KR Agg B
++2.5% 0.2% -0.0% 0.20±0.20 (244) KR Short
++3.0% 0.2% -0.0% 0.02±0.03 (244) KR CD
+-0.6% 4.2% -4.6% 5.81±0.19 (36) AGG
+-2.4% 5.7% -6.0% 7.19±0.44 (36) LQD
+[P04] 52 weeks 2025-12-01 ~ 2026-11-23
+ Weight, risk share
+ 25%  27.3% KR Agg A
+ 15%  17.9% KR Agg B
+ 10%   0.2% KR Short
+ 10%   0.0% KR CD
+ 25%  30.9% AGG
+ 15%  23.7% LQD
+Volatility 3.09% (average measured separately 3.45%), duration 4.42
+95% VaR 0.68%, ES 0.85% (3 weeks)
+[Q09] Group duration: all / without Korean rate data
+Short 0.68 (ETFs: 3) / 1.64 (ETFs: 1)
+Aggregate 5.03 (ETFs: 7) / 5.76 (ETFs: 2)

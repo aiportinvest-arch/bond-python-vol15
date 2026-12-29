@@ -1,0 +1,13 @@
+Entrada             Tasa peor Pérd. peor VaR créd.
+Valores iniciales      12.82%       5.13      4.33
+Correlación 30%        33.30%      13.32     12.52
+Confianza 99%           8.24%       3.29      2.49
+Recuperación 40%       12.82%       7.69      6.49
+Recuperación 0%        12.82%      12.82     10.82
+Recuperación 80%       12.82%       2.56      2.16
+Cuantil 99.9% según el número de emisores
+(recuperación 60%, pérdida por 100 de valor nominal)
+   20 emisores  impagos   5  pérdida 10.00  prob. acum. 0.99975
+   50 emisores  impagos   9  pérdida  7.20  prob. acum. 0.99949
+  200 emisores  impagos  28  pérdida  5.60  prob. acum. 0.99911
+ 1000 emisores  impagos 131  pérdida  5.24  prob. acum. 0.99904

@@ -1,0 +1,9 @@
+    Start   Rate 5% Hazard 4%
+  100.000    95.624   100.000 Government bond
+   98.494    94.207    93.416 Corporate bond
+  100.000   100.000   100.000 Floating-rate note
+  886.920   860.708   886.920 ELB bond part
+  115.681   107.337   115.681 MBS
+   -2.063     2.460    -2.063 Pay-fixed swap
+Government bond duration 4.491y
+Corporate bond without default 104.08

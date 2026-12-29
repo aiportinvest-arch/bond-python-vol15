@@ -1,0 +1,14 @@
+Expected exposure [132.38, 186.65]
+Loss given default [92.665, 130.652]
+Default-free 90.48 - CVA 5.773 = 84.71
+Average loss on default 115.46
+Default prob. x2          11.546
+Recovery 0% / 60%         8.247 / 3.299
+Volatility 10% / 40%      3.986 / 7.000
+Collateral threshold 200  5.773
+Collateral threshold 180  5.633
+Collateral threshold 130  4.550
+Collateral threshold  50  1.750
+Collateral threshold   0  0.000
+Netting, screen method (subtract from mean)  4.981
+Netting, strike moved to 1,525               5.316

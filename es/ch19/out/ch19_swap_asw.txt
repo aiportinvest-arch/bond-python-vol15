@@ -1,0 +1,22 @@
+Variable 18.127 - fija 20.190 = -2.0626
+Tasa de equilibrio con 1, 2 y 4 pagos al año: 4.081% 4.040% 4.020%
+DV01 0.0463, con la curva en 5%: +2.460
+Si se omite el período de 1/2: -22.25
+
+Años  Exp. esperada  Exp. 95%  (vol. de tasas: 100bp anual)
+   1          0.783     4.326
+   2          1.024     5.184
+   3          0.923     4.534
+   4          0.572     2.769
+
+Nocional de cobertura 108
+-100bp: bono +5.15 swap -5.12 total +0.03
++100bp: bono -4.85 swap +4.88 total +0.03
+
+Precio con la curva swap 104.082
+Precio   ASW (a)  a-CDS 50bp  'Gan./año' (pantalla)
+ 95.0    204.5bp    +154.5bp           -
+100.0     91.9bp     +41.9bp           -
+102.5     35.6bp     -14.4bp      14.4bp
+105.0    -20.7bp     -70.7bp      70.7bp
+110.0   -133.2bp    -183.2bp     183.2bp

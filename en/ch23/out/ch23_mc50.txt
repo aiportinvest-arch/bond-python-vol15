@@ -1,0 +1,6 @@
+Seed 7: mean, 99%, 99.9% (0.8, 4.8, 7.2)
+Screen: 0.8 4.8 7.2
+99.9% values for seeds 1-20: {6.4: 11, 7.2: 5, 8.0: 4}
+Daily, 21-trading-day change: 487 obs from 2024-10, max widening 11.3bp (2024-12-24) → -0.51%
+Month-end, one-month change: 319 obs from 2000-01, max widening 164.0bp (2008-10-31) → -7.38%
+Month-end spread peak (431, '2008-12-31')

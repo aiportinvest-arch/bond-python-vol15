@@ -1,0 +1,6 @@
+769 rows → 623 issues, issues listed under several kinds: 67
+KRW bonds outstanding: KRW 1,175.3 trillion (before merging 1,256.1),
+  share of the KRW 3,225 trillion total: 36.4%
+Foreign-currency bonds 24, issues with a traded yield 207
+Maturing: 12 months KRW 171.59 trillion, 24 months KRW 300.03 trillion
+Peak month 202703 KRW 39.60 trillion, top four months' share of 12 months 69%

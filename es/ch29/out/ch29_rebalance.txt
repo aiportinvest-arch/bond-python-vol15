@@ -1,0 +1,8 @@
+Banda N.º  Costo(pb)  Retorno  Desvío máx.(pp)
+±0.5  5    0.30       +4.954%  0.73
+±1    2    0.21       +4.960%  1.08
+±2    0    0.00       +4.915%  1.08
+±99   0    0.00       +4.915%  1.08
+Fechas de rebalanceo con ±1: 2025-04-08 2025-05-13
+250 días: ±1 -1.81% (rebalanceos: 0), sin tocar -1.81%
+750 días: ±1 +12.66% (rebalanceos: 3), sin tocar +12.65%

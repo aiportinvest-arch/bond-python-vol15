@@ -1,0 +1,11 @@
+Pruebas 202 no coinciden 0 | QuantLib 8 no coinciden 0 | salida 0
+Pruebas con valor distinto al del archivo de la pantalla 0
+  identidad (diferencia 0) 54
+  cifra de manual o documento regulatorio 45
+  valor obtenido por separado 44
+  dirección 38
+  verdadero/falso 21
+Pruebas de manual que más tolerancia consumen
+  T14 1.6259 frente a 1.63 (tolerancia 0.005, 82%)
+  T03 5.7729 frente a 5.77 (tolerancia 0.005, 57%)
+  T41 0.1282 frente a 0.128 (tolerancia 0.0005, 47%)

@@ -1,0 +1,14 @@
+carry +1.000% rolldown +0.198% rate -1.276% spread +0.425% convexity +0.005%
+sum +0.352%, repriced +0.350%, residual +0.0023%
+sum, repriced, residual, rolldown
+ +4.007%  +4.000% +0.007% +0.729% 1y holding
+ +0.139%  +0.139% +0.000% -0.015% slope 0
+ -2.537%  -2.548% +0.012% +0.198% rate +100bp
+ +6.015%  +6.032% -0.016% +0.198% rate −100bp
+-10.529% -10.623% +0.094% +0.198% rate +200, spread +100
+ +0.846%  +0.844% +0.002% +0.584% starting yield 6%
+Break-even rate rise (spread change 0)
+  0.25y: screen formula 28.5bp, repriced 28.3bp
+  0.5y: screen formula 60.1bp, repriced 59.5bp
+  1y: screen formula 130.3bp, repriced 133.1bp
+Without subtracting accrued interest: price +0.99%, with carry +1.99%

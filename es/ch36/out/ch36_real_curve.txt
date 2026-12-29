@@ -1,0 +1,14 @@
+[63 días hábiles] 2025-01-02 a 2026-11-27, 413 ventanas
+  Supuesto paralelo: +0.0000 a +0.0493
+  Real por plazo:    -0.8190 a +0.5191
+  Solo activo corto: -1.8855 a +2.3491
+  Ventanas con real por plazo negativo: 34%
+  Peor ventana 2025-02-24→2025-05-23
+    -13 pb -15 pb +11 pb
+[3 meses, fin de mes] 1990-01-31 a 2026-11-27, 440 ventanas
+  Supuesto paralelo: +0.0000 a +0.1471
+  Real por plazo:    -1.2550 a +1.0870
+  Solo activo corto: -4.2451 a +3.7759
+  Ventanas con real por plazo negativo: 47%
+  Peor ventana 2002-04-30→2002-07-31
+    -101 pb -100 pb -60 pb

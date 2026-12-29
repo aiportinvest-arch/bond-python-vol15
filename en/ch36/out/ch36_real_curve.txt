@@ -1,0 +1,14 @@
+[63 trading days] 2025-01-02~2026-11-27, 413 windows
+  Parallel assumption: +0.0000 ~ +0.0493
+  Actual by maturity: -0.8190 ~ +0.5191
+  Short asset only: -1.8855 ~ +2.3491
+  Windows with negative actual-by-maturity 34%
+  Worst window 2025-02-24→2025-05-23
+    -13bp -15bp +11bp
+[Month-end, 3 months] 1990-01-31~2026-11-27, 440 windows
+  Parallel assumption: +0.0000 ~ +0.1471
+  Actual by maturity: -1.2550 ~ +1.0870
+  Short asset only: -4.2451 ~ +3.7759
+  Windows with negative actual-by-maturity 47%
+  Worst window 2002-04-30→2002-07-31
+    -101bp -100bp -60bp

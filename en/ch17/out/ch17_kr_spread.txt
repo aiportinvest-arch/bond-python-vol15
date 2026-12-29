@@ -1,0 +1,11 @@
+2026-11-27 Rtg   Spread    Engine  s/(1-R)
+           AA-     65bp     1.06%    1.09%
+          BBB-    649bp    10.58%   10.82%
+AA- month-end, 323 months 2000-01~2026-11: 21~431bp (max 2008-12), current percentile 54%
+
+Index: implied hazard rate 0.5721%
+Move      Price   Change   Screen (-D x move)
+  +0bp  100.271   +0.000   +0.000
+ -25bp  101.397   +1.126   +1.112
++100bp   95.986   -4.285   -4.447
++200bp   92.028   -8.243   -8.895

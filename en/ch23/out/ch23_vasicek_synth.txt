@@ -1,0 +1,12 @@
+Input             Worst PD  Worst loss  Credit VaR
+Base case           12.82%        5.13        4.33
+Correlation 30%     33.30%       13.32       12.52
+Confidence 99%       8.24%        3.29        2.49
+Recovery 40%        12.82%        7.69        6.49
+Recovery 0%         12.82%       12.82       10.82
+Recovery 80%        12.82%        2.56        2.16
+99.9% quantile by number of names (recovery 60%, loss per 100 face)
+   20 names  defaults   5  loss 10.00  cum. prob. 0.99975
+   50 names  defaults   9  loss  7.20  cum. prob. 0.99949
+  200 names  defaults  28  loss  5.60  cum. prob. 0.99911
+ 1000 names  defaults 131  loss  5.24  cum. prob. 0.99904

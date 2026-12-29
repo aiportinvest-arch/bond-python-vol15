@@ -1,0 +1,10 @@
+Tesoro 10 años - real 10 años = equilibrio: 259/259 días
+2026-11-25 Tesoro 4.85 real 2.73 equilibrio 2.12 por cociente 2.06
+Rango del equilibrio 2.12 2.5 último ('2026-11-27', 2.15)
+Caso: precio en pantalla, valor del techo | precio en Python
+Valores iniciales: 100.000, — | 100.000
+Margen de descuento 1.5%: 99.049, — | 99.049
+Trayectoria +100 pb: 101.649, — | 101.649
++techo 3.5%: 100.771, 1.144 | 100.771
++volatilidad 50%: 100.771, 1.673 | 100.771
+Precio tras un choque de tasas de +200 pb 100.000

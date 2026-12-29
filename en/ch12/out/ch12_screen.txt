@@ -1,0 +1,19 @@
+[1] Panel 04: collateral ratio / recovery / spread / price / loss
+    50% / 70.0% / 60 bp / 96.89 / 30.0
+    80% / 88.0% / 24 bp / 98.45 / 12.0
+    100% / 100.0% / 0 bp / 99.49 / 0.0
+    110% / 100.0% / 0 bp / 99.49 / 0.0
+    130% / 100.0% / 0 bp / 99.49 / 0.0
+    150% / 100.0% / 0 bp / 99.49 / 0.0
+[2] Changing inputs: recovery / spread / unsecured / price
+    Collateral 80%: 88.0% / 24 bp / 120 bp / 98.45
+    Collateral 50%, issuer recovery 20%: 60.0% / 80 bp / 160 bp / 96.03
+    Collateral 80%, hazard rate 8%: 88.0% / 96 bp / 480 bp / 95.50
+    Collateral 80%, maturity 10y: 88.0% / 24 bp / 120 bp / 97.30
+[3] 3y spreads (bp) 2024-10-31 ~ 2026-11-27, 508 business days
+    min / median / max / last
+    AA- − KTB: 39.2 / 58.2 / 72.3 / 65.5
+    BBB- − KTB: 624.1 / 637.6 / 653.0 / 649.5
+    BBB- − AA-: 574.1 / 580.8 / 586.3 / 584.0
+[4] Product map (20261130): 10 covered bonds, balance KRW 2.04 trillion
+    coupon 2.76~3.20%, remaining maturity 2.7~7.7y

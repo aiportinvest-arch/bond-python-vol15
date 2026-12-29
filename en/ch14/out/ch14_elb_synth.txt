@@ -1,0 +1,21 @@
+[1] Zero 835.27  budget 164.73  call 22.50  participation 73.2%
+    Redemption at index 120: 1,146.4
+[2] Interest forgone (at maturity) 197.2, break-even index 126.9%
+[3] Participation: rate across, volatility down
+               2%      3%      4%      6%      8%
+     10%    58.2%   73.1%   82.8%   93.1%   97.4%
+     20%    35.4%   48.1%   58.3%   73.2%   82.9%
+     40%    19.9%   28.3%   35.8%   48.6%   58.9%
+     60%    14.0%   20.3%   26.1%   36.5%   45.4%
+[4] Strike / participation / redemption at index 100, 120, 150
+     80   47.2%  1,094.5  1,189.0  1,330.7
+    100   73.2%  1,000.0  1,146.4  1,366.1
+    120  120.7%  1,000.0  1,000.0  1,362.0
+[5] Participation by maturity: 1y 53.0%  2y 65.8%  3y 73.2%  5y 82.0%
+[6] Issuer spread / fee / participation / 3y default prob.
+      0bp  0%  73.2%  0.0%
+      0bp  2%  64.3%  0.0%
+    100bp  0%  84.2%  4.9%
+    100bp  2%  75.3%  4.9%
+    200bp  0%  94.8%  9.5%
+    200bp  2%  85.9%  9.5%

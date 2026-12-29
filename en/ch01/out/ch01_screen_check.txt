@@ -1,0 +1,14 @@
+  Screen    Python Sens(scr)  Remeasured
+  100.00   100.000      4.49        4.49  Government bond
+   98.49    98.494      4.30        4.46  Corporate bond
+ 100.000   100.000      0.25        0.00  Floating-rate note
+   886.9   886.920      2.88        3.00  ELB bond part
+  115.68   115.681      5.00        7.70  MBS
+  -2.063    -2.063      4.63       -4.63  Pay-fixed swap
+
+2026-11-30 29,324 issues, KRW 3,225.3 trillion
+  Share   Issues Avg size (KRW 100 million)
+  44.6%      495   29,034  Government
+  30.3%    9,255    1,057  Financial
+   7.3%    9,297      254  Corporate
+Callable 7,727 issues, puttable 1,493 issues

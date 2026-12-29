@@ -1,0 +1,11 @@
+A11 valores iniciales: wv=8.453 dil=0.8333 plain=10.144 bd=94.45 tot=102.90
+A11 no separable: wv=8.453 dil=0.8333 plain=10.144 bd=94.45 tot=102.90
+A11 warrant a 5 años: wv=11.797 dil=0.8333 plain=14.156 bd=94.45 tot=106.25
+A12 valores iniciales: eb=106.854 pf=106.979 cr=0.125 pr=100.00 pbx=51%
+A12 tasa de impago 5%: eb=106.410 pf=106.979 cr=0.569 pr=100.00 pbx=51%
+EB en Python 106.854, emisor sin riesgo 106.979, 3 pasos 107.442
+Probabilidad de canje: 12 pasos 40.1% 201 pasos 51.3%
+Acción 30, tasa de impago 0/5/10%: 96.56 94.55 92.64
+Acción 50, tasa de impago 0/5/10%: 106.98 106.41 105.97
+Acción 70, tasa de impago 0/5/10%: 140.00 140.00 140.00
+Número de emisiones {'BW': 92, 'CB': 1559, 'EB': 286}

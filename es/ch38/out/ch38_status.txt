@@ -1,0 +1,8 @@
+Archivo de estado 2026-11-30T04:40:56Z | fuentes 15 | descargas correctas 15
+Revisión   | Exceso pantalla | Exceso lote (+5 días)
+2026-11-30 |               3 |                     1
+2026-12-01 |               5 |                     1
+2026-12-02 |              14 |                     1
+2026-12-04 |              15 |                     1
+2026-12-10 |              15 |                    14
+2026-12-22 |              15 |                    15

@@ -1,0 +1,14 @@
+Motor (50 pasos)  104.081579 100.210096 96.937242
+Python (50 pasos) 104.081579 100.210096 96.937242
+
+Pasos     Bono  Call/año  Call/paso  Dif.
+  10   104.082   100.199     98.499 1.700
+  50   104.082   100.210     96.937 3.273
+ 100   104.082   100.220     96.759 3.461
+ 250   104.082   100.228     96.645 3.583
+Call en cada paso más interés acumulado: 100.116
+Prueba Q5: QuantLib 100.228625 motor (250 pasos) 100.228075
+OAS con precio 100 y call en cada paso: -141.5bp
+
+KTB a 3 años: 245 días hábiles, cambio en 60 días -21.0 a +72.3bp
+Con la mayor baja: bono simple +0.96%, rescatable +0.40%
