@@ -4,7 +4,8 @@ from pathlib import Path
 from statistics import median
 from ch03_amort_strips import price
 if "AIPORT_ROOT" not in os.environ:
-    sys.exit("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    print("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    sys.exit(2)
 ROOT = Path(os.environ["AIPORT_ROOT"])
 JS = r"""
 const fs = require("fs"), R = process.argv[1]; let S, rows;

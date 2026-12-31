@@ -3,7 +3,8 @@ import json, os, subprocess, sys
 from pathlib import Path
 from ch04_tree_oas import tree, value
 if "AIPORT_ROOT" not in os.environ:
-    sys.exit("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    print("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    sys.exit(2)
 ROOT = Path(os.environ["AIPORT_ROOT"])
 JS = r"""
 const R = process.argv[1], out = {};

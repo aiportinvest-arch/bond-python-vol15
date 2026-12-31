@@ -5,7 +5,8 @@ from pathlib import Path
 from statistics import median
 from ch03_amort_strips import price
 if "AIPORT_ROOT" not in os.environ:
-    sys.exit("Falta AIPORT_ROOT. Consulte las salidas en out/.")
+    print("Falta AIPORT_ROOT. Consulte las salidas en out/.")
+    sys.exit(2)
 ROOT = Path(os.environ["AIPORT_ROOT"])
 JS = r"""
 const fs = require("fs"), R = process.argv[1]; let S, rows;

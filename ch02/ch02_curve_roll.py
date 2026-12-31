@@ -3,7 +3,8 @@ import json, os, subprocess, sys
 from pathlib import Path
 from ch02_price_at import price_at, risk
 if "AIPORT_ROOT" not in os.environ:
-    sys.exit("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    print("AIPORT_ROOT 가 없다. out/ 의 출력을 읽는다.")
+    sys.exit(2)
 ROOT = Path(os.environ["AIPORT_ROOT"])
 JS = r"""
 const fs = require("fs"), R = process.argv[1], rows = []; let S;

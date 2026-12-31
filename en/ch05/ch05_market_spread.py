@@ -3,7 +3,8 @@ import json, os, subprocess, sys
 from pathlib import Path
 from ch05_hazard_price import P
 if "AIPORT_ROOT" not in os.environ:
-    sys.exit("AIPORT_ROOT is not set. Read the output in out/ instead.")
+    print("AIPORT_ROOT is not set. Read the output in out/ instead.")
+    sys.exit(2)
 ROOT = Path(os.environ["AIPORT_ROOT"])
 JS = r"""
 const fs = require("fs"), R = process.argv[1], o = {}; let S, rows;
